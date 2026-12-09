@@ -1,6 +1,7 @@
-# CienComuniTec (Grupo Taperebá)
+# Osibar · Amazônica Ongisu (Grupo Taperebá)
 
-Working material for a workshop project: sketching an NGO that would co-develop technology with
+Working material for a workshop project: sketching a collective (working name "Osibar", subtitle
+"Amazônica Ongisu", "Amazonian roots" in the Kuikuro language; formerly "CienComuniTec") that would co-develop technology with
 indigenous peoples, quilombola communities and traditional peoples and communities in the Amazon.
 
 **Website:** https://patball1.github.io/tapereba/ (Portuguese, with an English version at `/en/`)
