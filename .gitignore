@@ -1,0 +1,7 @@
+# Private working material: team names, workshop programme, participant details
+context/
+# Third-party source documents: linked from literature/bibliography.md instead
+literature/sources/
+# Local-only records (Drive links and IDs)
+*.local.md
+.DS_Store
