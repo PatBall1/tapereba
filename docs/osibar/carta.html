@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17271e">
+  <meta name="description"
+    content="Osibar: uma proposta do Grupo Taperebá para co-desenvolver tecnologia com as comunidades tradicionais da Amazônia. Comunidade, saberes tradicionais e tecnologia, nessa ordem de escuta.">
+  <title>Osibar · Carta de fundação (rascunho)</title>
+  <link rel="icon" type="image/png" href="assets/logo-96.png">
+
+  <link rel="preload" href="assets/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=25">
+</head>
+
+<body id="topo">
+  <!-- Friso geométrico inspirado em cestaria/grafismo tradicional -->
+  <div class="woven-border" aria-hidden="true"></div>
+
+  <!-- BARRA SUPERIOR UNIFORME EM LINHA ÚNICA + SELETOR PT/EN -->
+  <div class="navbar-wrap">
+    <header class="navbar">
+      <a class="logo-lockup" href="index.html" aria-label="Osibar">
+        <span class="logo-emblem">
+          <img src="assets/logo-96.png" alt="Raízes: símbolo do Osibar">
+        </span>
+        <span class="logo-title">
+          <strong>Osi<span>bar</span></strong>
+          <small>Amazônica Ongisu</small>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a href="index.html#ideia" data-en="Mission">Missão</a>
+        <a href="index.html#principios" data-en="Principles">Princípios</a>
+        <a href="index.html#escuta" data-en="How it works">Como funciona</a>
+        <a href="index.html#governanca" data-en="Who decides">Quem decide</a>
+        <a href="index.html#origem" data-en="Who we are">Quem somos</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="carta.html" class="is-active" data-en="Charter">Carta</a>
+        <a href="modelo.html" data-en="Budget">Orçamento</a>
+        <a href="materiais.html" data-en="Materials">Materiais</a>
+      </nav>
+
+      <div class="nav-cta-group">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn is-active" data-set-lang="pt">PT</button>
+          <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        </div>
+        <a class="btn btn-ochre nav-support" href="index.html#apoie" data-en="Support">Apoie</a>
+        <button class="mobile-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav"
+          aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </header>
+
+    <nav class="mobile-drawer" id="mobileNav" hidden aria-label="Menu móvel">
+      <a href="index.html#nome" data-en="The name">O nome</a>
+      <a href="index.html#ideia" data-en="Our mission">Nossa missão</a>
+      <a href="index.html#saberes" data-en="Traditional knowledge">Saberes tradicionais</a>
+      <a href="index.html#principios" data-en="Our 15 principles">Os 15 princípios</a>
+      <a href="index.html#escuta" data-en="How it works">Como funciona</a>
+      <a href="index.html#governanca" data-en="Who decides">Quem decide</a>
+      <a href="index.html#apoie" data-en="Take part and support">Faça parte e apoie</a>
+      <a href="index.html#origem" data-en="Where we come from, who we are">De onde viemos, quem somos</a>
+      <a href="carta.html" data-en="Founding charter">Carta de fundação</a>
+      <a href="modelo.html" data-en="Budget">Orçamento</a>
+      <a href="materiais.html" data-en="Example materials">Materiais de exemplo</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="section page-intro">
+      <div class="container doc">
+        <p class="doc-actions">
+          <a class="btn btn-ghost-dark" href="index.html#governanca" data-en="← Back">← Voltar</a>
+          <a class="btn btn-ghost-dark" href="modelo.html" data-en="See the budget">Ver o orçamento</a>
+        </p>
+        <div class="only-pt" lang="pt-BR">
+<h1>Osibar: carta de fundação (rascunho 0.1)</h1>
+<p><strong>Situação.</strong> Rascunho de trabalho escrito pelo Grupo Taperebá em 10 de dezembro de 2026, para discussão. Não é um estatuto, não é parecer jurídico e ainda não obriga ninguém. Só passa a valer quando a primeira comunidade que convidar o Osibar tiver lido, alterado e ratificado o texto (cláusula 13). Versão em inglês: <a href="carta.html">charter.md</a>. Orçamento: <a href="modelo.html">../finance/financial-model.md</a>.</p>
+<h2>Preâmbulo</h2>
+<p>Comunidade, saberes tradicionais e tecnologia, nessa ordem de escuta. O Osibar existe para ajudar comunidades da Amazônia a responder às perguntas que elas mesmas querem responder, com tecnologia que elas escolhem, que é delas e que conseguem manter funcionando. O nome é uma palavra da língua Kuikuro que significa "ação" e "vamos navegar no mundo". O subtítulo, <em>Amazônica Ongisu</em>, significa "raízes amazônicas".</p>
+<p>A maioria dos projetos deste tipo começa com um aparelho e procura um lugar para colocá-lo. O Osibar começa com um convite e pode terminar sem aparelho nenhum.</p>
+<h2>1. Natureza</h2>
+<p>1.1 O Osibar é uma iniciativa sem fins lucrativos, apartidária e laica. Ninguém recebe parte de eventual excedente.</p>
+<p>1.2 Enquanto nenhuma comunidade tiver ratificado esta carta, o Osibar é uma proposta do Grupo Taperebá e não guarda dinheiro, dados nem equipamentos em nome próprio.</p>
+<p>1.3 Registrar o Osibar como associação ou funcionar dentro de uma organização anfitriã é decisão da primeira assembleia geral (cláusula 11).</p>
+<h2>2. Finalidade</h2>
+<p>2.1 Co-desenvolver tecnologia de monitoramento ambiental com povos indígenas, comunidades quilombolas e povos e comunidades tradicionais da Amazônia, a convite deles e sob a governança deles.</p>
+<p>2.2 Garantir que os dados, os saberes e os equipamentos fiquem sob o controle da comunidade que os produziu.</p>
+<p>2.3 Deixar na comunidade pessoas capazes de operar, consertar, modificar ou desligar o que foi construído.</p>
+<p>2.4 Compartilhar abertamente, com a concordância da comunidade, os métodos que deram certo e os que não deram.</p>
+<h2>3. O que o Osibar não faz</h2>
+<p>3.1 Entrar em um território, coletar dados ou publicar qualquer coisa sobre uma comunidade sem o consentimento dela, dado pela sua própria forma de decidir.</p>
+<p>3.2 Escolher a tecnologia antes de a comunidade escolher a pergunta.</p>
+<p>3.3 Falar em nome de uma comunidade, ou apresentá-la como parceira antes de ela mesma dizer que é.</p>
+<p>3.4 Vender, licenciar ou dar acesso aos dados ou saberes de uma comunidade. Só a comunidade pode.</p>
+<p>3.5 Cobrar de uma comunidade pela participação.</p>
+<p>3.6 Acessar conhecimento tradicional associado à biodiversidade (plantas, sementes, alimentos, remédios), a não ser pelo processo da Lei 13.123/2015 e com a concordância da própria comunidade.</p>
+<h2>4. Princípios</h2>
+<p>O Osibar adota os quinze princípios escritos pelo grupo (Anexo A). Quando uma regra desta carta e um princípio discordarem, vale o princípio e a regra é reescrita.</p>
+<h2>5. Governança</h2>
+<p>5.1 <strong>Assembleia geral.</strong> Todas as pessoas associadas, um voto cada. Aprova as contas, elege a coordenação e altera esta carta. Mudanças nas cláusulas 3, 5.2, 6, 7 e 12 precisam também da concordância do Conselho das Comunidades.</p>
+<p>5.2 <strong>Conselho das Comunidades.</strong> Cada comunidade parceira indica seus representantes à sua maneira. O conselho:</p>
+<ul>
+<li>tem veto vinculante sobre tudo o que acontece nos territórios de seus membros ou que se diz sobre eles;</li>
+<li>aprova o plano e o orçamento anuais antes da votação na assembleia;</li>
+<li>decide quais financiadores o Osibar pode aceitar (cláusula 9.6);</li>
+<li>é remunerado pelo seu tempo (cláusula 9.2) e se reúne na língua que seus membros escolherem.</li>
+</ul>
+<p>Até a entrada de uma segunda comunidade, a instância de governança da primeira comunidade faz as vezes de conselho.</p>
+<p>5.3 <strong>Coordenação executiva.</strong> No mínimo três pessoas, ao menos uma delas indígena ou de comunidade tradicional, com mandato de dois anos, renovável uma vez. Conduz o trabalho e presta contas à assembleia e ao conselho.</p>
+<p>5.4 <strong>Conselho fiscal.</strong> Três pessoas que não são da coordenação examinam as contas todo ano. A partir do segundo ano, as contas passam também por auditoria externa.</p>
+<p>5.5 <strong>Roda de escuta.</strong> Duas pessoas de confiança das comunidades, independentes da coordenação, recebem reclamações em qualquer língua e por qualquer canal, inclusive mensagem de voz. Podem suspender uma atividade por até trinta dias enquanto o conselho decide.</p>
+<h2>6. Consentimento e o direito de dizer não</h2>
+<p>6.1 O trabalho só começa depois de um convite ou de um aceite da comunidade, seguindo o protocolo de consulta dela, quando existir.</p>
+<p>6.2 O consentimento é livre, prévio, informado e contínuo. Pode ser recusado, suspenso, renegociado ou retirado a qualquer momento, pela comunidade como um todo ou por qualquer pessoa quanto à própria participação.</p>
+<p>6.3 A primeira fase com qualquer comunidade é uma fase de escuta, com orçamento próprio. Uma comunidade que escuta e depois diz não não fracassou, e o Osibar também não. Os custos dessa fase nunca são cobrados da comunidade.</p>
+<p>6.4 Cada parceria é registrada em um acordo escrito na língua da comunidade e em português, dizendo o que será feito, quem decide, quem é remunerado, de quem é cada coisa e o que acontece no final. O acordo é revisto em conjunto pelo menos uma vez por ano.</p>
+<h2>7. Dados e saberes</h2>
+<p>7.1 Os dados produzidos em um território são da comunidade. O Osibar só guarda cópia mediante licença escrita da comunidade, que ela pode encerrar.</p>
+<p>7.2 A comunidade decide o que fica dentro do território, o que é compartilhado com parceiros identificados e o que é publicado. Locais sagrados ou sensíveis nunca são registrados sem decisão específica.</p>
+<p>7.3 A primeira cópia dos dados fica em armazenamento controlado pela comunidade. Nada é apagado ou transferido sem a concordância dela.</p>
+<p>7.4 Imagens e vozes de pessoas dependem do consentimento de cada pessoa, além do da comunidade.</p>
+<p>7.5 A autoria segue a contribuição. Pesquisadoras e pesquisadores comunitários assinam como autores quando quiserem, e a comunidade recebe o crédito na forma que escolher.</p>
+<h2>8. Tecnologia</h2>
+<p>8.1 A tecnologia nasce da co-criação. Nenhum produto, fornecedor ou aparelho de pessoa fundadora sai na frente.</p>
+<p>8.2 Projetos de hardware, software e materiais didáticos feitos com recursos do Osibar são publicados sob licenças abertas, salvo se a comunidade decidir de outra forma, por razões suas.</p>
+<p>8.3 Nada é instalado sem um plano, com custos, para energia, conectividade, peças de reposição, conserto e retirada.</p>
+<p>8.4 <strong>Partes relacionadas.</strong> Quem tiver interesse financeiro ou profissional em um aparelho, serviço ou fornecedor declara isso por escrito e não participa da decisão de usá-lo; quem decide é o Conselho das Comunidades.</p>
+<h2>9. Dinheiro</h2>
+<p>9.1 <strong>Parcela comunitária.</strong> No mínimo 40% do gasto de cada ano é controlado pelas comunidades parceiras ou pago diretamente a elas e a seus membros.</p>
+<p>9.2 <strong>Tempo remunerado.</strong> Membros da comunidade são remunerados por governança, pesquisa, interpretação e ensino, em valores combinados com a comunidade e nunca inferiores aos de um profissional de fora por trabalho equivalente.</p>
+<p>9.3 <strong>Depois do projeto.</strong> Cada instalação tem um fundo de sustentação reservado, separado antes da compra do equipamento e entregue à comunidade junto com ele.</p>
+<p>9.4 <strong>Proporção salarial.</strong> O maior salário não passa de três vezes o menor, ambos contados em equivalente de tempo integral e incluindo as bolsas de pesquisadoras e pesquisadores comunitários.</p>
+<p>9.5 <strong>Contas abertas.</strong> O orçamento e as contas são publicados todo ano e apresentados pessoalmente em cada comunidade parceira, na língua dela e de uma forma que não dependa de leitura.</p>
+<p>9.6 <strong>Financiadores.</strong> Nenhum financiador obtém direitos sobre dados, acesso a território ou voz nas decisões de uma comunidade. O Conselho das Comunidades pode recusar qualquer fonte de dinheiro, e o Osibar não aceita recursos de quem esteja em disputa com uma comunidade parceira por terra ou recursos.</p>
+<p>9.7 <strong>Limites.</strong> Os custos indiretos ficam em até 15% do gasto. O Osibar forma uma reserva de três meses de custos fixos.</p>
+<p>9.8 <strong>Intermediação.</strong> O Osibar não cobra de pesquisadores ou empresas de fora para apresentá-los a comunidades. Qualquer serviço pago desse tipo, no futuro, depende de decisão do Conselho das Comunidades, que decide também o destino da receita.</p>
+<h2>10. Pessoas</h2>
+<p>10.1 As contratações dão prioridade a pessoas das comunidades parceiras e da Amazônia.</p>
+<p>10.2 Quem trabalha com o Osibar assina esta carta e o acordo de parceria correspondente antes de entrar em um território.</p>
+<p>10.3 As línguas de trabalho são a língua da comunidade e o português. O inglês é usado apenas na comunicação com o exterior.</p>
+<h2>11. Responsabilidades legais</h2>
+<p>11.1 Pesquisa com pessoas passa por avaliação ética antes de qualquer coleta de dados. A pesquisadora ou o pesquisador responsável, indicado no acordo de parceria, faz o pedido e responde por ele.</p>
+<p>11.2 O ingresso em terra indígena segue o processo de autorização da FUNAI e o protocolo da própria comunidade. O consentimento da comunidade vem primeiro.</p>
+<p>11.3 Membros que não são brasileiros atuam apenas dentro de parceria liderada por instituição brasileira, onde a lei exigir.</p>
+<p>11.4 <strong>Casa jurídica.</strong> Na primeira fase, o Osibar funciona dentro de uma organização anfitriã escolhida com a primeira comunidade. A assembleia só decide sobre o registro do Osibar como associação depois que uma primeira parceria tiver passado por uma revisão anual completa.</p>
+<h2>12. Terminar bem</h2>
+<p>12.1 Uma parceria termina quando a comunidade disser, ou quando o trabalho combinado estiver feito. Antes disso, os equipamentos, os dados, a documentação e o fundo de sustentação são entregues à comunidade, ou retirados, se ela preferir.</p>
+<p>12.2 Se o Osibar for encerrado, o que ele tiver passa às associações das comunidades parceiras, ou a uma entidade sem fins lucrativos escolhida por elas.</p>
+<p>12.3 <strong>Prazo final.</strong> Se nenhuma comunidade tiver convidado o Osibar e ratificado esta carta em até dezoito meses depois do primeiro financiamento, o Osibar se encerra, publica o que aprendeu e devolve os recursos não gastos.</p>
+<h2>13. Ratificação e revisão</h2>
+<p>13.1 Esta carta é oferecida, não anunciada. A primeira comunidade que convidar pode reescrever qualquer parte.</p>
+<p>13.2 A carta é revista todo ano pela assembleia e pelo Conselho das Comunidades, em conjunto.</p>
+<hr />
+<h2>Anexo A. Do princípio à cláusula e à linha do orçamento</h2>
+<p>As linhas de orçamento são as do modelo financeiro.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Princípio</th>
+<th>Cláusula da carta</th>
+<th>Linha do orçamento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Apresentação e transparência</td>
+<td>6.1, 6.4, 9.5</td>
+<td>Assembleias comunitárias; Devolutiva e contas abertas</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Autodeterminação e governança local</td>
+<td>5.2, 6.1, 11.2</td>
+<td>Conselho das Comunidades: tempo remunerado</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Consentimento livre, prévio, informado e contínuo</td>
+<td>6</td>
+<td>Fase de escuta (todas as linhas); Assembleias (revisão anual do acordo)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Responsabilidade ética e institucional</td>
+<td>11.1, 5.5</td>
+<td>Ética, autorização e jurídico; Roda de escuta</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Coconstrução da pesquisa</td>
+<td>3.2, 8.1</td>
+<td>Pesquisadores comunitários; Prototipagem e equipamentos</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Escuta ativa e humildade epistêmica</td>
+<td>6.3</td>
+<td>Fase de escuta (todas as linhas)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Continuidade e reciprocidade</td>
+<td>8.3, 9.3, 12.1</td>
+<td>Fundo de sustentação; Energia e conectividade</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Justiça epistêmica</td>
+<td>7.5, 9.2, 9.4</td>
+<td>Pesquisadores comunitários; Conselho: tempo remunerado</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Respeito à diversidade linguística</td>
+<td>5.2, 6.4, 10.3</td>
+<td>Interpretação e tradução</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Um livro para a comunidade</td>
+<td>9.5</td>
+<td>Materiais na língua da comunidade</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Levar as comunidades aos congressos</td>
+<td>7.5</td>
+<td>Delegados comunitários em congressos</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Guia e boletim</td>
+<td>8.2</td>
+<td>Materiais na língua da comunidade</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Cuidado de não causar danos</td>
+<td>3, 5.5, 7.2</td>
+<td>Roda de escuta; Avaliação independente</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Soberania dos dados e do conhecimento</td>
+<td>7</td>
+<td>Gestão dos dados</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Validação da comunidade</td>
+<td>5.2, 13</td>
+<td>Assembleias comunitárias; Avaliação independente</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Anexo B. Desta carta a uma associação registrada</h2>
+<p>Este anexo registra o que a lei brasileira exigiria se a assembleia decidir pelo registro (cláusula 11.4). É pesquisa, não parecer jurídico; uma advogada ou um advogado do terceiro setor e uma contadora ou um contador devem confirmar. Fontes e grau de verificação em ../literature/notes-09-legal-form-funders.md (em inglês).</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Tema</th>
+<th>O que diz a lei</th>
+<th>Consequência para o Osibar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Conteúdo do estatuto</td>
+<td>O art. 54 do Código Civil lista sete itens: denominação, fins e sede; admissão, demissão e exclusão de associados; direitos e deveres; fontes de recursos; constituição e funcionamento dos órgãos deliberativos; alteração do estatuto e dissolução; gestão administrativa e aprovação das contas.</td>
+<td>As cláusulas 1, 2, 5, 9, 12 e 13 dão a substância. Faltam as regras de associação (admissão, exclusão com direito de defesa, art. 57).</td>
+</tr>
+<tr>
+<td>Assentos das comunidades</td>
+<td>O art. 55 permite categorias de associados com vantagens especiais.</td>
+<td>Nossa leitura: é o gancho jurídico para o Conselho das Comunidades e o seu veto. A confirmar com advogada ou advogado.</td>
+</tr>
+<tr>
+<td>Assembleia</td>
+<td>O art. 59 reserva à assembleia apenas a destituição de administradores e a alteração do estatuto. O art. 48-A permite assembleias por meio eletrônico.</td>
+<td>Nossa leitura: o estatuto pode dar ao conselho a aprovação prévia do orçamento, como na cláusula 5.2. Como o art. 59 reserva à assembleia a alteração do estatuto, a concordância do conselho com alterações (cláusula 5.1) pode precisar de outra forma jurídica. Os dois pontos a confirmar com advogada ou advogado. Membros no exterior participam on-line.</td>
+</tr>
+<tr>
+<td>Dissolução</td>
+<td>Art. 61: o patrimônio remanescente vai para a entidade sem fins econômicos indicada no estatuto. A Lei 13.019/2014, art. 33, III, pede entidade "de igual natureza".</td>
+<td>A cláusula 12.2 indica as associações das próprias comunidades parceiras. O estatuto deve excluir a restituição de contribuições aos associados.</td>
+</tr>
+<tr>
+<td>Recursos públicos</td>
+<td>Lei 13.019/2014, art. 33, V: um, dois ou três anos de CNPJ ativo para parcerias com município, estado ou União. O art. 35-A permite que uma organização com mais de cinco anos de CNPJ assine e repasse recursos a outra mais nova (atuação em rede).</td>
+<td>Uma associação nova não firma parceria federal antes do terceiro ano. Trabalhar por meio de uma anfitriã estabelecida é o caminho jurídico, além de prático.</td>
+</tr>
+<tr>
+<td>Remuneração da coordenação</td>
+<td>Lei 9.532/1997, art. 12, §2º, "a" (aplicado às associações isentas pelo art. 15, §3º): dirigentes podem ser remunerados se atuarem na gestão executiva, a valor de mercado da região, com valor fixado pela assembleia e registrado em ata.</td>
+<td>Compatível com as cláusulas 5.3 e 9.4. Os salários precisam ser votados e registrados em ata.</td>
+</tr>
+<tr>
+<td>Membros do exterior</td>
+<td>Não encontramos restrição de nacionalidade para fundadores ou dirigentes no Código Civil nem na Lei de Registros Públicos. Todo dirigente precisa de CPF.</td>
+<td>Desenho adotado: representantes legais (presidência e tesouraria) residentes no Brasil; membros no exterior como associados fundadores e no conselho ou na assembleia. A confirmar no cartório.</td>
+</tr>
+<tr>
+<td>Imposto sobre doações</td>
+<td>A Lei Complementar 227/2026, art. 149, torna imunes ao ITCMD as doações a instituições sem fins lucrativos de relevância pública e social, mas só a partir do protocolo de uma declaração na Secretaria de Fazenda do estado.</td>
+<td>Protocolar a declaração logo após o registro e antes de chegar a primeira doação do exterior.</td>
+</tr>
+<tr>
+<td>Lei da Biodiversidade</td>
+<td>A Lei 13.123/2015 trata de patrimônio genético e de conhecimento sobre espécies e seus usos. Pelo texto do art. 2º, leituras físicas de sensores (ar, água, temperatura) ficam fora. Pessoa natural estrangeira não pode acessar conhecimento tradicional associado (art. 11, §1º).</td>
+<td>A cláusula 3.6 se mantém. Qualquer passo em direção a eDNA, espécies bioindicadoras ou saberes sobre plantas traz a lei para dentro.</td>
+</tr>
+</tbody>
+</table></div>
+        </div>
+        <div class="only-en" lang="en">
+<h1>Osibar: founding charter (draft 0.1)</h1>
+<p><strong>Status.</strong> Working draft written by Grupo Taperebá on 10 December 2026 for discussion. It is not an <em>estatuto</em>, it is not legal advice, and it binds nobody yet. It takes effect only when the first community that invites Osibar has read it, changed it and ratified it (clause 13). Portuguese version: <a href="carta.html">charter.pt.md</a>. Budget: <a href="modelo.html">../finance/financial-model.md</a>.</p>
+<h2>Preamble</h2>
+<p>Community, traditional knowledge and technology, listening in that order. Osibar exists to help communities in the Amazon answer questions they themselves want answered, with technology they choose, own and can keep running. The name is a word in the Kuikuro language meaning "action" and "let us navigate the world". Its subtitle, <em>Amazônica Ongisu</em>, means "Amazonian roots".</p>
+<p>Most projects of this kind start with a device and look for a place to put it. Osibar starts with an invitation and may end with no device at all.</p>
+<h2>1. Nature</h2>
+<p>1.1 Osibar is a non-profit, non-partisan, secular initiative. Nobody receives a share of any surplus.</p>
+<p>1.2 Until a community has ratified this charter, Osibar is a proposal of Grupo Taperebá and holds no money, no data and no equipment in its own name.</p>
+<p>1.3 Whether Osibar registers as an association or runs inside a host organisation is a decision for the first general assembly (clause 11).</p>
+<h2>2. Purpose</h2>
+<p>2.1 To co-develop environmental monitoring technology with indigenous peoples, quilombola communities and traditional peoples and communities of the Amazon, at their invitation and under their governance.</p>
+<p>2.2 To make sure the data, the knowledge and the equipment stay under the control of the community that produced them.</p>
+<p>2.3 To leave behind people in the community who can run, repair, change or switch off what was built.</p>
+<p>2.4 To share openly, with the community's agreement, the methods that worked and the ones that failed.</p>
+<h2>3. What Osibar will not do</h2>
+<p>3.1 Enter a territory, collect data or publish anything about a community without its consent, given through its own way of deciding.</p>
+<p>3.2 Choose the technology before the community has chosen the question.</p>
+<p>3.3 Speak for a community, or describe one as a partner before it has said so itself.</p>
+<p>3.4 Sell, license or give access to a community's data or knowledge. Only the community can.</p>
+<p>3.5 Charge a community for taking part.</p>
+<p>3.6 Access traditional knowledge linked to biodiversity (plants, seeds, foods, medicines) except through the process set by Lei 13.123/2015 and with the community's own agreement.</p>
+<h2>4. Principles</h2>
+<p>Osibar adopts the fifteen principles written by the group (Annex A). Where a rule in this charter and a principle disagree, the principle wins and the rule is rewritten.</p>
+<h2>5. Governance</h2>
+<p>5.1 <strong>General assembly.</strong> All members, one vote each. It approves the accounts, elects the coordination and changes this charter. Changes to clauses 3, 5.2, 6, 7 and 12 also need the agreement of the Council of Communities.</p>
+<p>5.2 <strong>Council of Communities.</strong> Each partner community appoints its representatives in its own way. The council:</p>
+<ul>
+<li>has a binding veto over anything that happens in, or is said about, its members' territories;</li>
+<li>approves the annual plan and budget before the assembly votes on them;</li>
+<li>decides which funders Osibar may accept (clause 9.6);</li>
+<li>is paid for its time (clause 9.2) and meets in the language its members choose.</li>
+</ul>
+<p>Until a second community joins, the first community's own governance body acts as the council.</p>
+<p>5.3 <strong>Executive coordination.</strong> At least three people, at least one of them indigenous or from a traditional community, serving two-year terms renewable once. It runs the work and answers to the assembly and the council.</p>
+<p>5.4 <strong>Fiscal council.</strong> Three people who are not coordinators check the accounts each year. From the second year the accounts are also audited externally.</p>
+<p>5.5 <strong>Listening circle.</strong> Two people trusted by the communities and independent of the coordination receive complaints, in any language and by any channel, including voice message. They can suspend an activity for up to thirty days while the council decides.</p>
+<h2>6. Consent and the right to say no</h2>
+<p>6.1 Work begins only after an invitation or an acceptance by the community, following its consultation protocol where one exists.</p>
+<p>6.2 Consent is free, prior, informed and continuous. It can be refused, paused, renegotiated or withdrawn at any point, by the community as a whole or by any person for their own participation.</p>
+<p>6.3 The first phase with any community is a listening phase with its own budget. A community that listens and then says no has not failed, and neither has Osibar. The costs of that phase are never recovered from the community.</p>
+<p>6.4 Each partnership is written down as an agreement in the community's language and in Portuguese, saying what will be done, who decides, who is paid, who owns what, and what happens at the end. It is reviewed together at least once a year.</p>
+<h2>7. Data and knowledge</h2>
+<p>7.1 Data produced in a territory belong to the community. Osibar holds a copy only under a written licence from the community, which the community can end.</p>
+<p>7.2 The community decides what stays inside the territory, what is shared with named partners and what is published. Locations of sacred or sensitive places are never recorded without a specific decision.</p>
+<p>7.3 The first copy of the data lives on storage the community controls. Nothing is deleted or moved without its agreement.</p>
+<p>7.4 Images and voices of people need each person's consent as well as the community's.</p>
+<p>7.5 Authorship follows contribution. Community researchers are named as authors when they wish to be, and the community is credited in the form it chooses.</p>
+<h2>8. Technology</h2>
+<p>8.1 The technology comes out of co-creation. No product, supplier or founder's device has a head start.</p>
+<p>8.2 Hardware designs, software and teaching materials made with Osibar funds are published under open licences, unless the community decides otherwise for its own reasons.</p>
+<p>8.3 Nothing is installed without a costed plan for power, connectivity, spare parts, repair and removal.</p>
+<p>8.4 <strong>Related parties.</strong> A member who has a financial or professional interest in a device, service or supplier declares it in writing, takes no part in the decision to use it, and the Council of Communities decides.</p>
+<h2>9. Money</h2>
+<p>9.1 <strong>Community share.</strong> At least 40% of each year's spending is controlled by, or paid directly to, partner communities and their members.</p>
+<p>9.2 <strong>Paid time.</strong> Community members are paid for governance, research, interpretation and teaching at rates agreed with the community, never below what an outside professional would receive for equivalent work.</p>
+<p>9.3 <strong>After the project.</strong> Each installation carries a ring-fenced sustainment fund, set aside before the equipment is bought and handed to the community with it.</p>
+<p>9.4 <strong>Pay ratio.</strong> The highest salary is no more than three times the lowest, both counted as full-time equivalents and including community researchers' stipends.</p>
+<p>9.5 <strong>Open books.</strong> The budget and the accounts are published each year and presented in person to each partner community, in its language and in a form that does not require reading.</p>
+<p>9.6 <strong>Funders.</strong> No funder obtains rights over data, access to a territory or a say in what a community decides. The Council of Communities can refuse any source of money, and Osibar does not accept funds from parties in dispute with a partner community over its land or resources.</p>
+<p>9.7 <strong>Limits.</strong> Indirect costs stay at or below 15% of spending. Osibar builds a reserve of three months of core costs.</p>
+<p>9.8 <strong>Brokering.</strong> Osibar does not charge outside researchers or companies for introductions to communities. Any future paid service of that kind needs a decision of the Council of Communities, which also decides where the income goes.</p>
+<h2>10. People</h2>
+<p>10.1 Hiring gives priority to people from partner communities and from the Amazon.</p>
+<p>10.2 Everyone who works with Osibar signs this charter and the relevant partnership agreement before entering a territory.</p>
+<p>10.3 Working languages are the community's language and Portuguese. English is used only for communication abroad.</p>
+<h2>11. Legal responsibilities</h2>
+<p>11.1 Research with people goes through ethics review before any data collection. The responsible researcher, named in the partnership agreement, makes the application and answers for it.</p>
+<p>11.2 Entry into indigenous land follows FUNAI's authorisation process and the community's own protocol. The community's consent comes first.</p>
+<p>11.3 Members who are not Brazilian act only within a partnership led by a Brazilian institution where the law requires it.</p>
+<p>11.4 <strong>Legal home.</strong> In its first phase Osibar runs under a host organisation chosen with the first community. The assembly decides on registering Osibar as an association only after a first partnership has been through a full yearly review.</p>
+<h2>12. Ending well</h2>
+<p>12.1 A partnership ends when the community says so, or when the agreed work is done. Before it ends, the equipment, the data, the documentation and the sustainment fund are handed to the community, or removed if the community prefers.</p>
+<p>12.2 If Osibar closes, whatever it owns passes to the partner communities' own associations, or to a non-profit they choose.</p>
+<p>12.3 <strong>Sunset.</strong> If no community has invited Osibar and ratified this charter within eighteen months of its first funding, Osibar closes, publishes what it learned and returns unspent funds.</p>
+<h2>13. Ratification and review</h2>
+<p>13.1 This charter is offered, not announced. The first inviting community may rewrite any part of it.</p>
+<p>13.2 It is reviewed every year by the assembly and the Council of Communities together.</p>
+<hr />
+<h2>Annex A. From principle to clause to budget line</h2>
+<p>The budget lines are those of the financial model.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Principle</th>
+<th>Charter clause</th>
+<th>Budget line</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Introduction and transparency</td>
+<td>6.1, 6.4, 9.5</td>
+<td>Community assemblies; Report-back and open accounts</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Self-determination and local governance</td>
+<td>5.2, 6.1, 11.2</td>
+<td>Council of Communities: paid time</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Free, prior, informed and continuous consent</td>
+<td>6</td>
+<td>Listening phase (all lines); Community assemblies (yearly agreement review)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Ethical and institutional responsibility</td>
+<td>11.1, 5.5</td>
+<td>Ethics, authorisation and legal; Listening circle</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Co-construction of the research</td>
+<td>3.2, 8.1</td>
+<td>Community researchers; Prototyping and equipment</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Active listening and epistemic humility</td>
+<td>6.3</td>
+<td>Listening phase (all lines)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Continuity and reciprocity</td>
+<td>8.3, 9.3, 12.1</td>
+<td>Sustainment fund; Power and connectivity</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Epistemic justice</td>
+<td>7.5, 9.2, 9.4</td>
+<td>Community researchers; Council: paid time</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Respect for linguistic diversity</td>
+<td>5.2, 6.4, 10.3</td>
+<td>Interpretation and translation</td>
+</tr>
+<tr>
+<td>10</td>
+<td>A book for the community</td>
+<td>9.5</td>
+<td>Community-language materials</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Bring communities to the conferences</td>
+<td>7.5</td>
+<td>Community delegates to conferences</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Guide and bulletin</td>
+<td>8.2</td>
+<td>Community-language materials</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Care to do no harm</td>
+<td>3, 5.5, 7.2</td>
+<td>Listening circle; Independent evaluation</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Sovereignty over data and knowledge</td>
+<td>7</td>
+<td>Data stewardship</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Validation by the community</td>
+<td>5.2, 13</td>
+<td>Community assemblies; Independent evaluation</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Annex B. From this charter to a registered association</h2>
+<p>This annex records what Brazilian law would require if the assembly decides to register (clause 11.4). It is research, not legal advice; a third-sector lawyer and an accountant should confirm it. Sources and evidence tags are in ../literature/notes-09-legal-form-funders.md.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>What the law says</th>
+<th>Consequence for Osibar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What a statute must contain</td>
+<td>Código Civil art. 54 lists seven items: name, purposes and seat; admission, resignation and exclusion of members; members' rights and duties; sources of funds; how the deliberative bodies work; how the statute is amended and the association dissolved; management and approval of accounts.</td>
+<td>Clauses 1, 2, 5, 9, 12 and 13 supply the substance. Membership rules (admission, exclusion with right of defence, art. 57) are still to be written.</td>
+</tr>
+<tr>
+<td>Community seats</td>
+<td>Art. 55 allows categories of members with special advantages.</td>
+<td>Our reading: this is the legal hook for the Council of Communities and its veto. To confirm with a lawyer.</td>
+</tr>
+<tr>
+<td>Assembly</td>
+<td>Art. 59 reserves to the assembly only the removal of administrators and changes to the statute. Art. 48-A allows electronic assemblies.</td>
+<td>Our reading: the statute can give budget approval to the council first, as clause 5.2 does. Because art. 59 reserves changes to the statute to the assembly, the council's consent to amendments in clause 5.1 may need a different legal form. Both points to confirm with a lawyer. Members abroad can take part online.</td>
+</tr>
+<tr>
+<td>Dissolution</td>
+<td>Art. 61: remaining assets go to the non-profit entity named in the statute. Lei 13.019/2014 art. 33, III asks for an entity "of the same nature".</td>
+<td>Clause 12.2 names the partner communities' own associations. The statute should exclude members recovering their contributions.</td>
+</tr>
+<tr>
+<td>Public funding</td>
+<td>Lei 13.019/2014 art. 33, V: one, two or three years of active CNPJ for municipal, state or federal partnerships. Art. 35-A lets an organisation with more than five years of CNPJ sign and pass funds to a newer one.</td>
+<td>A new association cannot hold a federal partnership before its third year. Working through an established host is the legal route as well as the practical one.</td>
+</tr>
+<tr>
+<td>Paying coordinators</td>
+<td>Lei 9.532/1997 art. 12 §2 "a" (applied to exempt associations by art. 15 §3): directors may be paid if they work in executive management, at regional market value, with the amount fixed by the assembly and recorded in minutes.</td>
+<td>Compatible with clauses 5.3 and 9.4. Salaries must be voted and minuted.</td>
+</tr>
+<tr>
+<td>Members from abroad</td>
+<td>No nationality restriction on founders or directors was found in the Código Civil or the registry law. Every officer needs a CPF.</td>
+<td>Design assumed: legal representatives (president and treasurer) resident in Brazil; members abroad sit as founding members and on the council or assembly. To confirm with the registry office.</td>
+</tr>
+<tr>
+<td>Tax on donations</td>
+<td>Lei Complementar 227/2026 art. 149 makes donations to non-profits of public and social relevance immune from the state gift tax (ITCMD), but only from the date a declaration is filed with the state tax authority.</td>
+<td>File the declaration immediately after registration and before the first foreign grant arrives.</td>
+</tr>
+<tr>
+<td>Biodiversity law</td>
+<td>Lei 13.123/2015 covers genetic heritage and knowledge about species and their uses. On the text of art. 2, physical sensor readings (air, water, temperature) fall outside it. Foreign individuals cannot access associated traditional knowledge (art. 11 §1).</td>
+<td>Clause 3.6 holds. Any move towards eDNA, bioindicator species or plant knowledge brings the law in.</td>
+</tr>
+</tbody>
+</table></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= RODAPÉ COM CARTÕES DE CONTATO ================= -->
+  <footer class="site-footer" id="contato">
+    <div class="container">
+      <div class="footer-contact-cards footer-contact-one">
+        <div class="f-card">
+          <small data-en="Talk to us">Fale com a gente</small>
+          <strong data-en="A community, a funder, a host, or someone with a skill to offer">Comunidade, financiador,
+            anfitriã ou alguém com um ofício a oferecer</strong>
+          <span data-en="We answer in Portuguese or English. If you think we got something wrong, we want to hear that too.">Respondemos
+            em português ou inglês. Se você acha que erramos em alguma coisa, também queremos ouvir.</span>
+          <a class="btn btn-ochre js-contact" href="index.html#apoie" data-subject="Osibar" data-en="Write to us">Escreva para nós</a>
+        </div>
+      </div>
+
+      <p class="prototype-note"
+        data-en="This site's look, name and images can be changed by the first community that invites us.">
+        O visual, o nome e as imagens deste site podem ser mudados pela primeira comunidade que nos convidar.</p>
+      <div class="footer-bottom">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <img src="assets/logo-96.png" alt="Osibar"
+            style="width:36px; height:36px; border-radius:8px; object-fit:contain; background:rgba(244,240,229,0.95); padding:2px;">
+          <div>
+            <strong style="color:var(--bg-cream);" data-en="Osibar · Grupo Taperebá">Osibar · Grupo Taperebá</strong> · <span data-en="Community, traditional knowledge and technology, listening in that order.">Comunidade,
+              saberes tradicionais e tecnologia, nessa ordem de escuta.</span>
+          </div>
+        </div>
+        <div style="display:flex; gap:18px; flex-wrap:wrap;">
+          <a href="index.html#ideia" data-en="Mission">Missão</a>
+          <a href="index.html#principios" data-en="Principles">Princípios</a>
+          <a href="index.html#governanca" data-en="Who decides">Quem decide</a>
+          <a href="index.html#apoie" data-en="Support">Apoie</a>
+          <a href="carta.html" data-en="Charter">Carta</a>
+          <a href="modelo.html" data-en="Budget">Orçamento</a>
+          <a href="materiais.html" data-en="Materials">Materiais</a>
+          <a href="#topo" data-en="Back to top ↑">Voltar ao topo ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX PARA IMAGENS DO DTPRO AIR MINI -->
+  <dialog class="contact-dialog" id="contactDialog" aria-labelledby="contactDialogTitle">
+    <h2 id="contactDialogTitle" data-en="Our contact channel opens soon">Nosso canal de contato abre em breve</h2>
+    <p data-en="We are setting up one address for communities, funders, hosts and volunteers. Please come back in a few days.">
+      Estamos preparando um endereço único para comunidades, financiadores, anfitriãs e voluntários. Volte em
+      alguns dias.</p>
+    <button class="btn btn-forest" type="button" id="closeContactDialog" data-en="Close">Fechar</button>
+  </dialog>
+
+  <dialog class="lightbox" id="mediaDialog" aria-label="Imagem ampliada">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:14px;">
+      <strong style="font-size:14px;" data-en="Visual Guide · DTPro Air Mini">Guia Visual · DTPro Air Mini</strong>
+      <button class="btn btn-ghost-dark" type="button" id="closeMediaDialog" style="padding:6px 14px;"
+        data-en="Close ×">Fechar ×</button>
+    </div>
+    <div
+      style="background:var(--bg-cream); border-radius:var(--radius-md); padding:18px; display:grid; place-items:center;">
+      <img id="mediaDialogImg" src="" alt="" style="max-height:64vh; width:auto; object-fit:contain;">
+    </div>
+    <p id="mediaDialogCaption" style="margin-top:12px; font-size:13.5px; color:var(--ink-muted);"></p>
+  </dialog>
+
+  <script src="app.js?v=20"></script>
+</body>
+
+</html>

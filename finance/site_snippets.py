@@ -279,39 +279,106 @@ ways = "".join(f"""
 MONEY_PT = ["Recebido por uma organização anfitriã, nunca por pessoas", "No mínimo 40% controlado pelas comunidades", "Contas publicadas e apresentadas em cada comunidade", "O Conselho das Comunidades pode recusar qualquer fonte"]
 MONEY_EN = ["Held by a host organisation, never by individuals", "At least 40% controlled by communities", "Accounts published and presented in each community", "The Council of Communities can refuse any source"]
 money = "".join(f'\n            <li data-en="{e(en)}">{e(pt)}</li>' for pt, en in zip(MONEY_PT, MONEY_EN))
-block = f"""    <section class="section" id="governanca">
+GOV_NODES = [
+    ("Comunidades parceiras", "Partner communities",
+     "Decidem do seu jeito, pelas suas próprias formas de decisão, e indicam quem as representa.",
+     "They decide in their own way, through their own forms of decision, and appoint those who represent them.", ""),
+    ("Conselho das Comunidades", "Council of Communities",
+     "Tem veto sobre o que acontece no território, aprova o orçamento e decide quais financiadores são aceitos.",
+     "Holds a veto over what happens in the territory, approves the budget and decides which funders are accepted.", " is-core"),
+    ("Coordenação executiva", "Executive coordination",
+     "No mínimo três pessoas, ao menos uma indígena ou de comunidade tradicional. Conduz o trabalho e presta contas.",
+     "At least three people, at least one Indigenous or from a traditional community. Runs the work and answers for it.", ""),
+]
+GOV_CHECKS = [
+    ("Roda de escuta", "Listening circle",
+     "Duas pessoas independentes recebem reclamações em qualquer língua, inclusive por voz, e podem suspender uma atividade.",
+     "Two independent people receive complaints in any language, including by voice, and can suspend an activity."),
+    ("Conselho fiscal", "Fiscal council",
+     "Examina as contas todo ano; a partir do segundo ano, há também auditoria externa.",
+     "Examines the accounts every year; from the second year there is also an external audit."),
+    ("Assembleia geral", "General assembly",
+     "Aprova as contas e elege a coordenação. Não muda as regras centrais sem o Conselho das Comunidades.",
+     "Approves the accounts and elects the coordination. It cannot change the core rules without the Council of Communities."),
+]
+gov_nodes = "".join(f"""
+            <li class="gov-node{cls}">
+              <h3 data-en="{e(ten)}">{e(t)}</h3>
+              <p data-en="{e(den)}">{e(d)}</p>
+            </li>""" for t, ten, d, den, cls in GOV_NODES)
+gov_checks = "".join(f"""
+            <li>
+              <h3 data-en="{e(ten)}">{e(t)}</h3>
+              <p data-en="{e(den)}">{e(d)}</p>
+            </li>""" for t, ten, d, den in GOV_CHECKS)
+gov_rules = "".join(f"""
+          <li>
+            <span class="ed-num">{i:02d}</span>
+            <div>
+              <h3 data-en="{e(en[0])}">{e(pt[0])}</h3>
+              <p data-en="{e(en[1])}">{e(pt[1])}</p>
+            </div>
+          </li>""" for i, (pt, en) in enumerate(zip(GOV_PT, GOV_EN), 1))
+segs = "".join(f'<span class="seg seg{i}" style="flex:{x/P_TOTAL:.4f}"></span>' for i, (pt, en, x) in enumerate(p_rows))
+legend = "".join(f"""
+            <li><i class="seg{i}"></i><span data-en="{e(en)}">{e(pt)}</span><b data-en="{pct(x/P_TOTAL)} · R$ {mil_en(x)}k">{pct(x/P_TOTAL)} · R$ {mil_pt(x)} mil</b></li>""" for i, (pt, en, x) in enumerate(p_rows))
+side_ways = "".join(f"""
+            <li>
+              <span class="way-who" data-en="{e(wen)}">{e(w)}</span>
+              <h3 data-en="{e(ten)}">{e(t)}</h3>
+              <p data-en="{e(den)}">{e(d)}</p>
+              <a class="text-link on-dark js-contact" href="#contato" data-subject="{e(subj)}" data-en="{e(cen)} →">{e(c)} →</a>
+            </li>""" for k, (w, wen, t, ten, d, den, c, cen, subj) in enumerate(WAYS) if k != 1)
+DW = WAYS[1]
+block = f"""    <section class="section gov-section" id="governanca">
       <div class="container">
-        <div class="section-header split">
+        <div class="lede lede-split">
           <div>
-            <span class="pill-tag" data-en="Who decides">Quem decide</span>
-            <h2 class="section-title" data-en-html="Those who live in the territory <span>decide</span>">Quem vive no território <span>decide</span></h2>
-            <p class="section-lead"
-              data-en="Our founding charter puts communities in charge, from the veto to the budget. Six rules hold it together.">
-              Nossa carta de fundação coloca as comunidades no comando, do veto ao orçamento. Seis regras
-              sustentam tudo.</p>
+            <span class="eyebrow" data-en="Who decides">Quem decide</span>
+            <h2 class="display" data-en-html="Those who live in the territory <em>decide</em>">Quem vive no território <em>decide</em></h2>
+            <p data-en="Our founding charter puts communities in charge, from the veto to the budget.">
+              Nossa carta de fundação coloca as comunidades no comando, do veto ao orçamento.</p>
           </div>
           <a class="btn btn-ghost-dark" href="carta.html" data-en="Read the full charter →">Ler a carta completa →</a>
         </div>
 
-        <div class="principles-grid">{cards}
-        </div>
-
-        <div class="budget-panel" id="piloto">
-          <div>
-            <span class="pill-tag" data-en="The first step · one listening year">O primeiro passo · um ano de escuta</span>
-            <h3 class="budget-total" data-en="R$ {mil_en(P_TOTAL)} thousand">R$ {mil_pt(P_TOTAL)} mil</h3>
-            <p data-en="That is what a year of listening with one community costs: twelve months, no equipment bought, and more than half of the budget in the community's hands. At the end the community says yes or no, and both count as a result.">
-              É o que custa um ano de escuta com uma comunidade: doze meses, sem compra de equipamento, e mais da
-              metade do orçamento nas mãos da comunidade. No fim, ela diz sim ou não, e os dois contam como
-              resultado.</p>
-            <ul class="pillar-bullets">{rules}
+        <div class="gov-diagram">
+          <ol class="gov-chain">{gov_nodes}
+          </ol>
+          <div class="gov-side">
+            <span class="eyebrow" data-en="Who keeps watch">Quem vigia</span>
+            <ul class="gov-checks">{gov_checks}
             </ul>
           </div>
-          <div class="budget-bars">
-            <span class="budget-label" data-en="Where each real goes">Para onde vai cada real</span>{bars}
-            <p class="principles-note" data-en="After a yes, three years of co-creation cost between {mi_en(LEAN)} and {mi_en(tot[3])}, depending on how many communities take part.">
+        </div>
+
+        <h3 class="sub-display" data-en="Six rules that hold it together">Seis regras que sustentam tudo</h3>
+        <ol class="ed-list ed-list-3">{gov_rules}
+        </ol>
+      </div>
+    </section>
+
+    <section class="section pilot-section" id="piloto">
+      <div class="container">
+        <div class="pilot-head">
+          <div>
+            <span class="eyebrow" data-en="The first step · one listening year">O primeiro passo · um ano de escuta</span>
+            <p class="pilot-figure" data-en="R$ {mil_en(P_TOTAL)}k">R$ {mil_pt(P_TOTAL)} mil</p>
+          </div>
+          <p class="pilot-copy" data-en="That is what a year of listening with one community costs: twelve months, no equipment bought, and more than half of the budget in the community's hands. At the end the community says yes or no, and both count as a result.">
+            É o que custa um ano de escuta com uma comunidade: doze meses, sem compra de equipamento, e mais da metade
+            do orçamento nas mãos da comunidade. No fim, ela diz sim ou não, e os dois contam como resultado.</p>
+        </div>
+        <div class="bigbar" role="img" aria-label="Divisão do orçamento do ano de escuta">{segs}</div>
+        <ul class="bigbar-legend">{legend}
+        </ul>
+        <div class="pilot-foot">
+          <ul class="pillar-bullets">{rules}
+          </ul>
+          <div>
+            <p class="fine" data-en="After a yes, three years of co-creation cost between {mi_en(LEAN)} and {mi_en(tot[3])}, depending on how many communities take part.">
               Depois do sim, três anos de co-criação custam entre {mi_pt(LEAN)} e {mi_pt(tot[3])}, conforme o número de comunidades.</p>
-            <p><a class="btn btn-ghost-dark" href="modelo.html" data-en="See the budget line by line →">Ver o orçamento linha por linha →</a></p>
+            <p><a class="btn btn-forest" href="modelo.html" data-en="See the budget line by line →">Ver o orçamento linha por linha →</a></p>
           </div>
         </div>
       </div>
@@ -319,19 +386,25 @@ block = f"""    <section class="section" id="governanca">
 
     <section class="section support-section" id="apoie">
       <div class="container">
-        <div class="section-header">
-          <span class="pill-tag on-dark" data-en="Take part">Faça parte</span>
-          <h2 class="section-title" data-en-html="Four ways to <span>begin with us</span>">Quatro jeitos de <span>começar com a gente</span></h2>
-          <p class="section-lead"
-            data-en="Osibar begins with an invitation and with people willing to back a year of listening. Choose your way in.">
-            O Osibar começa com um convite e com gente disposta a sustentar um ano de escuta. Escolha o seu
-            caminho.</p>
+        <div class="lede">
+          <span class="eyebrow on-dark" data-en="Take part">Faça parte</span>
+          <h2 class="display" data-en-html="Four ways to <em>begin with us</em>">Quatro jeitos de <em>começar com a gente</em></h2>
+          <p data-en="Osibar begins with an invitation and with people willing to back a year of listening. Choose your way in.">
+            O Osibar começa com um convite e com gente disposta a sustentar um ano de escuta. Escolha o seu caminho.</p>
         </div>
-        <div class="ways-grid">{ways}
-        </div>
-        <div class="money-care">
-          <strong data-en="How we look after money">Como cuidamos do dinheiro</strong>
-          <ul>{money}
+        <div class="support-grid">
+          <article class="support-main">
+            <span class="way-who" data-en="{e(DW[1])}">{e(DW[0])}</span>
+            <h3 data-en="{e(DW[3])}">{e(DW[2])}</h3>
+            <p data-en="{e(DW[5])}">{e(DW[4])}</p>
+            <a class="btn btn-forest btn-lg js-contact" href="#contato" data-subject="{e(DW[8])}" data-en="{e(DW[7])}">{e(DW[6])}</a>
+            <div class="money-care">
+              <strong data-en="How we look after money">Como cuidamos do dinheiro</strong>
+              <ul>{money}
+              </ul>
+            </div>
+          </article>
+          <ul class="support-side">{side_ways}
           </ul>
         </div>
       </div>

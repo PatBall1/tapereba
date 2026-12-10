@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17271e">
+  <meta name="description"
+    content="Osibar: uma proposta do Grupo Taperebá para co-desenvolver tecnologia com as comunidades tradicionais da Amazônia. Comunidade, saberes tradicionais e tecnologia, nessa ordem de escuta.">
+  <title>Osibar · Comunidade, Saberes Tradicionais e Tecnologia</title>
+  <link rel="icon" type="image/png" href="assets/logo-96.png">
+
+  <link rel="preload" href="assets/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=25">
+</head>
+
+<body id="topo">
+  <!-- Friso geométrico inspirado em cestaria/grafismo tradicional -->
+  <div class="woven-border" aria-hidden="true"></div>
+
+  <!-- BARRA SUPERIOR UNIFORME EM LINHA ÚNICA + SELETOR PT/EN -->
+  <div class="navbar-wrap">
+    <header class="navbar">
+      <a class="logo-lockup" href="#topo" aria-label="Osibar">
+        <span class="logo-emblem">
+          <img src="assets/logo-96.png" alt="Raízes: símbolo do Osibar">
+        </span>
+        <span class="logo-title">
+          <strong>Osi<span>bar</span></strong>
+          <small>Amazônica Ongisu</small>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a href="#ideia" data-en="Mission">Missão</a>
+        <a href="#principios" data-en="Principles">Princípios</a>
+        <a href="#escuta" data-en="How it works">Como funciona</a>
+        <a href="#governanca" data-en="Who decides">Quem decide</a>
+        <a href="#origem" data-en="Who we are">Quem somos</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="carta.html" data-en="Charter">Carta</a>
+        <a href="modelo.html" data-en="Budget">Orçamento</a>
+        <a href="materiais.html" data-en="Materials">Materiais</a>
+      </nav>
+
+      <div class="nav-cta-group">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn is-active" data-set-lang="pt">PT</button>
+          <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        </div>
+        <a class="btn btn-ochre nav-support" href="#apoie" data-en="Support">Apoie</a>
+        <button class="mobile-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav"
+          aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </header>
+
+    <nav class="mobile-drawer" id="mobileNav" hidden aria-label="Menu móvel">
+      <a href="#nome" data-en="The name">O nome</a>
+      <a href="#ideia" data-en="Our mission">Nossa missão</a>
+      <a href="#saberes" data-en="Traditional knowledge">Saberes tradicionais</a>
+      <a href="#principios" data-en="Our 15 principles">Os 15 princípios</a>
+      <a href="#escuta" data-en="How it works">Como funciona</a>
+      <a href="#governanca" data-en="Who decides">Quem decide</a>
+      <a href="#apoie" data-en="Take part and support">Faça parte e apoie</a>
+      <a href="#origem" data-en="Where we come from, who we are">De onde viemos, quem somos</a>
+      <a href="carta.html" data-en="Founding charter">Carta de fundação</a>
+      <a href="modelo.html" data-en="Budget">Orçamento</a>
+      <a href="materiais.html" data-en="Example materials">Materiais de exemplo</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero2">
+      <picture class="hero2-media">
+        <source media="(max-width: 720px)" srcset="assets/hero/amazonia-hero-900.webp">
+        <img src="assets/hero/amazonia-hero-1600.webp" alt="Rio amazônico ao entardecer" fetchpriority="high">
+      </picture>
+      <div class="container hero2-inner">
+        <span class="eyebrow on-dark">Osibar · Amazônica Ongisu</span>
+        <h1 data-en-html="Community, traditional knowledge and technology, <em>listening in that order</em>.">Comunidade, saberes
+          tradicionais e tecnologia, <em>nessa ordem de escuta</em>.</h1>
+        <p class="hero2-sub"
+          data-en-html="Technology that starts from the community's own question. <strong>Osibar</strong> exists to co-develop sensors and tools with the traditional peoples and communities of the Amazon: by their invitation, at their pace, with data that stay with them.">
+          Tecnologia que nasce da pergunta da comunidade. O <strong>Osibar</strong> nasce para co-desenvolver sensores
+          e ferramentas com povos e comunidades tradicionais da Amazônia: a convite delas, no tempo delas, com dados
+          que ficam com elas.</p>
+        <div class="hero2-actions">
+          <a class="btn btn-ochre btn-lg" href="#apoie" data-en="Support the first listening year">Apoie o primeiro ano de escuta</a>
+          <a class="text-link on-dark" href="#escuta" data-en="How it works ↓">Como funciona ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="promises" aria-labelledby="promisesTitle">
+      <div class="container">
+        <h2 class="eyebrow on-dark" id="promisesTitle" data-en="Four commitments we start from">Quatro compromissos de partida</h2>
+        <ul>
+          <li>
+            <strong data-en="40%">40%</strong>
+            <span data-en="of the budget, at least, in the community&#x27;s hands">do orçamento, no mínimo, nas mãos da comunidade</span>
+          </li>
+          <li>
+            <strong data-en="1 year">1 ano</strong>
+            <span data-en="of paid listening before any device">de escuta remunerada antes de qualquer aparelho</span>
+          </li>
+          <li>
+            <strong data-en="3 : 1">3 : 1</strong>
+            <span data-en="is the ceiling between highest and lowest pay">é o teto entre o maior e o menor salário</span>
+          </li>
+          <li>
+            <strong data-en="18 months">18 meses</strong>
+            <span data-en="from first funding to be invited, or we close">a partir do primeiro recurso para sermos convidados, ou encerramos</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= O NOME (texto do grupo) ================= -->
+    <section class="section name-section" id="nome">
+      <div class="container name-grid">
+        <div class="name-word">
+          <span class="eyebrow" data-en="The name">O nome</span>
+          <p class="name-big" lang="kui">Osibar</p>
+          <p class="name-meaning" data-en-html="“action”<br><em>“let us navigate the world”</em>">“ação”<br><em>“vamos navegar no mundo”</em></p>
+          <p class="name-second" lang="kui">Amazônica Ongisu <span data-en="· Amazonian roots">· raízes amazônicas</span></p>
+        </div>
+        <div class="name-text">
+          <p data-en-html="&lt;strong&gt;Osibar&lt;/strong&gt; is the proposal Grupo Taperebá is designing: a platform to co-develop technology with the traditional communities of the Amazon. The name was suggested by an Indigenous leader who is part of the group; it is of Kuikuro origin and means “action” and “let us navigate the world”."><strong>Osibar</strong> é a proposta que o Grupo Taperebá está desenhando: uma plataforma para co-desenvolver tecnologia com as comunidades tradicionais da Amazônia. O nome foi sugerido por uma liderança indígena que faz parte do grupo; é de origem Kuikuro e significa “ação” e “vamos navegar no mundo”.</p>
+          <p data-en-html="&lt;strong&gt;Amazonian roots&lt;/strong&gt; (&lt;em&gt;Amazônica Ongisu&lt;/em&gt;) draws on Adenilson Barcelos&#x27;s work on the mangrove: a tangle of roots as a complex organisation, in which individual structures cross, support one another and share the same space. A root is no longer seen on its own; it becomes part of a larger weave, in permanent relation with water, soil and air."><strong>Raízes amazônicas</strong> (<em>Amazônica Ongisu</em>) inspira-se no trabalho de Adenilson Barcelos sobre o manguezal: um emaranhado de raízes como organização complexa, em que estruturas individuais se cruzam, se apoiam e compartilham o mesmo espaço. A raiz deixa de ser percebida isoladamente e passa a fazer parte de uma trama maior, em permanente relação com a água, o solo e o ar.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="roots-divider"><svg class="roots" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polyline class="r0" points="0,52.4 20,53.8 40,54.6 60,54.5 80,53.6 100,51.9 120,49.4 140,46.4 160,43.1 180,39.7 200,36.7 220,34.1 240,32.4 260,31.7 280,32.1 300,33.6 320,36.2 340,39.6 360,43.5 380,47.8 400,51.9 420,55.5 440,58.4 460,60.1 480,60.6 500,59.8 520,57.8 540,54.6 560,50.6 580,46.2 600,41.6 620,37.3 640,33.7 660,31.0 680,29.5 700,29.3 720,30.4 740,32.7 760,36.0 780,40.0 800,44.3 820,48.5 840,52.4 860,55.5 880,57.6 900,58.7 920,58.5 940,57.3 960,55.1 980,52.2 1000,48.8 1020,45.3 1040,41.9 1060,39.0 1080,36.8 1100,35.4 1120,34.8 1140,35.2 1160,36.3 1180,38.1 1200,40.2"/><polyline class="r1" points="0,51.9 20,48.5 40,44.2 60,40.0 80,36.8 100,35.3 120,35.8 140,38.2 160,42.1 180,46.6 200,50.8 220,53.8 240,55.0 260,54.0 280,51.2 300,47.1 320,42.6 340,38.6 360,36.1 380,35.4 400,36.8 420,39.8 440,43.8 460,48.0 480,51.4 500,53.4 520,53.6 540,52.0 560,49.0 580,45.4 600,41.8 620,39.1 640,37.7 660,37.9 680,39.5 700,42.2 720,45.3 740,48.1 760,50.1 780,50.9 800,50.4 820,48.9 840,46.7 860,44.4 880,42.4 900,41.1 920,40.7 940,41.2 960,42.5 980,44.1 1000,45.7 1020,47.0 1040,47.7 1060,47.8 1080,47.4 1100,46.5 1120,45.4 1140,44.4 1160,43.6 1180,43.3 1200,43.3"/><polyline class="r2" points="0,33.1 20,25.9 40,21.0 60,19.2 80,20.4 100,24.5 120,30.9 140,38.7 160,46.9 180,54.6 200,60.8 220,64.9 240,66.5 260,65.4 280,62.0 300,56.8 320,50.6 340,44.1 360,38.1 380,33.4 400,30.3 420,29.2 440,30.1 460,32.6 480,36.3 500,40.7 520,45.2 540,49.3 560,52.4 580,54.4 600,55.0 620,54.4 640,52.8 660,50.5 680,47.8 700,45.1 720,42.8 740,41.0 760,39.9 780,39.6 800,39.9 820,40.8 840,42.0 860,43.4 880,44.8 900,46.1 920,47.0 940,47.7 960,48.0 980,47.9 1000,47.6 1020,47.0 1040,46.1 1060,45.2 1080,44.2 1100,43.3 1120,42.5 1140,41.8 1160,41.6 1180,41.6 1200,42.2"/><polyline class="r0" points="0,31.7 20,33.1 40,35.1 60,37.4 80,39.9 100,42.5 120,45.0 140,47.3 160,49.2 180,50.7 200,51.7 220,52.2 240,52.3 260,52.0 280,51.3 300,50.4 320,49.3 340,48.1 360,46.8 380,45.7 400,44.6 420,43.8 440,43.1 460,42.6 480,42.3 500,42.2 520,42.2 540,42.4 560,42.7 580,43.0 600,43.4 620,43.9 640,44.4 660,44.9 680,45.4 700,45.9 720,46.4 740,46.9 760,47.3 780,47.6 800,47.9 820,48.1 840,48.0 860,47.8 880,47.4 900,46.8 920,45.9 940,44.9 960,43.7 980,42.4 1000,41.1 1020,39.8 1040,38.7 1060,37.8 1080,37.3 1100,37.1 1120,37.5 1140,38.3 1160,39.6 1180,41.4 1200,43.6"/><polyline class="r1" points="0,44.7 20,46.0 40,46.9 60,47.4 80,47.5 100,47.2 120,46.6 140,45.8 160,45.0 180,44.3 200,43.8 220,43.4 240,43.4 260,43.6 280,43.9 300,44.5 320,45.1 340,45.8 360,46.4 380,46.8 400,47.0 420,46.8 440,46.4 460,45.6 480,44.6 500,43.5 520,42.5 540,41.8 560,41.5 580,41.9 600,42.8 620,44.3 640,46.2 660,48.0 680,49.6 700,50.6 720,50.8 740,49.9 760,48.0 780,45.5 800,42.5 820,39.7 840,37.5 860,36.4 880,36.7 900,38.4 920,41.3 940,45.2 960,49.3 980,52.9 1000,55.5 1020,56.5 1040,55.6 1060,52.9 1080,48.7 1100,43.7 1120,38.7 1140,34.4 1160,31.7 1180,31.1 1200,32.8"/></svg></div>
+
+    <!-- ================= MISSÃO: TRÊS PALAVRAS, NESSA ORDEM ================= -->
+    <section class="section" id="ideia">
+      <div class="container">
+        <div class="lede">
+          <span class="eyebrow" data-en="Our mission">Nossa missão</span>
+          <h2 class="display" data-en-html="Three words, <em>in that order</em>">Três palavras, <em>nessa ordem</em></h2>
+          <p data-en="Our mission is to bring people, government and public policy closer together, with technology co-created from traditional knowledge and a collaborative network among communities.">
+            Nossa missão é aproximar povo, governo e políticas públicas, com tecnologia co-criada a partir dos saberes
+            tradicionais e uma rede colaborativa entre comunidades.</p>
+        </div>
+        <ol class="order-line">
+          <li>
+            <span class="order-num">1</span>
+            <h3 data-en="Community">Comunidade</h3>
+            <p data-en="Indigenous peoples, quilombola communities and traditional peoples and communities decide whether, when and how the work happens. Each community has its own way of deciding, and that is the one we follow.">Povos indígenas, comunidades quilombolas e povos e comunidades tradicionais decidem se, quando e como o trabalho acontece. Cada comunidade tem a sua forma de decidir, e é essa que seguimos.</p>
+            <span class="order-rule" data-en="Free, prior, informed and continuous consent">Consentimento livre, prévio, informado e contínuo</span>
+          </li>
+          <li>
+            <span class="order-num">2</span>
+            <h3 data-en="Traditional knowledge">Saberes tradicionais</h3>
+            <p data-en="People who live in the territory have observed the air, the waters, fire and the forest for generations. That knowledge guides what to measure, where and when, and it remains the community&#x27;s.">Quem vive no território observa o ar, as águas, o fogo e a floresta há gerações. Esses saberes orientam o que medir, onde e quando, e continuam sendo da comunidade.</p>
+            <span class="order-rule" data-en="Sovereignty over data and knowledge">Soberania dos dados e do conhecimento</span>
+          </li>
+          <li>
+            <span class="order-num">3</span>
+            <h3 data-en="Technology">Tecnologia</h3>
+            <p data-en="Only then comes technology: sensors and other tools chosen in co-creation, open, that the community can run, repair and switch off.">Só então vem a tecnologia: sensores e outras ferramentas escolhidos na co-criação, abertos, que a comunidade consegue operar, consertar e desligar.</p>
+            <span class="order-rule" data-en="No device has a head start">Nenhum aparelho sai na frente</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="manifesto-band" aria-label="Manifesto">
+      <div class="container">
+        <p data-en-html="No device before the question.<br><em>No question before the invitation.</em>">Nenhum aparelho
+          antes da pergunta.<br><em>Nenhuma pergunta antes do convite.</em></p>
+      </div>
+    </section>
+
+    <!-- ================= SABERES TRADICIONAIS ================= -->
+    <section class="section know-section" id="saberes">
+      <div class="container know-grid">
+        <figure class="know-figure">
+          <img loading="lazy" src="assets/hero/territorio-1200.webp" alt="Praia de rio com barcos na Amazônia" width="1200" height="800">
+        </figure>
+        <div>
+          <span class="eyebrow" data-en="Traditional knowledge">Saberes tradicionais</span>
+          <h2 class="display" data-en-html="A sensor does not replace <em>those who read the forest</em>">Um sensor não substitui <em>quem lê a floresta</em></h2>
+          <p class="know-lead" data-en="Knowledge systems can inform one another. For us that means technology is not added on top of what a community knows: it is shaped by it.">
+            Sistemas de conhecimento podem informar um ao outro. Para nós, isso quer dizer que a tecnologia não é
+            colocada por cima do que a comunidade sabe: ela é moldada por esse saber.</p>
+          <ul class="know-list">
+            <li data-en="The knowledge of those who live in the territory guides what to measure, where and when.">O saber de quem vive no território orienta o que medir, onde e quando.</li>
+            <li data-en="The community decides what it wants to share. Whatever is recorded stays with it.">A comunidade decide o que quer compartilhar. O que for registrado fica com ela.</li>
+            <li data-en="It also decides what remains in the territory and what is published.">Ela também decide o que permanece no território e o que é publicado.</li>
+            <li data-en="Materials are made in the community&#x27;s language and released only after it has validated them.">Materiais são feitos na língua da comunidade e só saem depois de validados por ela.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="roots-divider"><svg class="roots" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polyline class="r0" points="0,47.2 20,40.8 40,34.7 60,29.8 80,27.1 100,27.2 120,30.3 140,36.1 160,43.8 180,52.1 200,59.8 220,65.3 240,67.8 260,66.6 280,61.8 300,54.0 320,44.4 340,34.5 360,26.1 380,20.5 400,18.7 420,21.3 440,27.7 460,37.1 480,48.0 500,58.5 520,67.0 540,72.0 560,72.6 580,68.8 600,61.1 620,50.8 640,39.6 660,29.4 680,21.7 700,17.8 720,18.4 740,23.2 760,31.4 780,41.7 800,52.2 820,61.3 840,67.6 860,70.1 880,68.5 900,63.2 920,55.3 940,46.0 960,36.9 980,29.6 1000,25.0 1020,23.9 1040,26.1 1060,31.2 1080,38.2 1100,45.8 1120,52.8 1140,58.0 1160,60.9 1180,61.0 1200,58.6"/><polyline class="r1" points="0,26.3 20,24.5 40,24.3 60,26.0 80,29.2 100,33.9 120,39.5 140,45.7 160,51.9 180,57.6 200,62.2 220,65.4 240,66.9 260,66.5 280,64.4 300,60.7 320,55.7 340,49.9 360,43.7 380,37.8 400,32.6 420,28.5 440,25.9 460,25.0 480,25.7 500,28.0 520,31.6 540,36.2 560,41.3 580,46.5 600,51.4 620,55.4 640,58.5 660,60.2 680,60.6 700,59.7 720,57.6 740,54.6 760,51.1 780,47.3 800,43.6 820,40.3 840,37.7 860,35.9 880,35.0 900,35.0 920,35.9 940,37.4 960,39.4 980,41.6 1000,43.9 1020,46.0 1040,47.8 1060,49.1 1080,49.9 1100,50.2 1120,50.1 1140,49.5 1160,48.7 1180,47.6 1200,46.5"/><polyline class="r2" points="0,35.3 20,41.7 40,48.5 60,54.5 80,58.4 100,59.3 120,57.3 140,52.8 160,46.9 180,40.8 200,35.9 220,33.0 240,32.8 260,35.1 280,39.3 300,44.4 320,49.3 340,53.1 360,54.9 380,54.6 400,52.4 420,48.8 440,44.7 460,41.1 480,38.5 500,37.5 520,38.1 540,40.0 560,42.8 580,45.7 600,48.1 620,49.7 640,50.1 660,49.5 680,48.0 700,46.1 720,44.2 740,42.8 760,41.9 780,41.8 800,42.4 820,43.4 840,44.5 860,45.7 880,46.5 900,46.9 920,46.9 940,46.6 960,45.9 980,45.2 1000,44.4 1020,43.8 1040,43.5 1060,43.4 1080,43.7 1100,44.2 1120,45.0 1140,45.8 1160,46.6 1180,47.1 1200,47.2"/><polyline class="r0" points="0,48.5 20,49.8 40,50.5 60,50.4 80,49.7 100,48.5 120,47.1 140,45.5 160,44.0 180,42.8 200,41.9 220,41.5 240,41.6 260,42.1 280,42.8 300,43.7 320,44.6 340,45.5 360,46.2 380,46.7 400,46.9 420,46.8 440,46.6 460,46.2 480,45.7 500,45.2 520,44.8 540,44.4 560,44.1 580,44.0 600,44.0 620,44.0 640,44.2 660,44.5 680,44.8 700,45.1 720,45.5 740,45.8 760,46.1 780,46.2 800,46.3 820,46.1 840,45.8 860,45.4 880,44.8 900,44.2 920,43.5 940,43.0 960,42.6 980,42.6 1000,42.8 1020,43.3 1040,44.2 1060,45.3 1080,46.5 1100,47.6 1120,48.6 1140,49.2 1160,49.3 1180,48.9 1200,47.9"/><polyline class="r1" points="0,50.5 20,49.6 40,48.5 60,47.4 80,46.3 100,45.3 120,44.4 140,43.7 160,43.1 180,42.6 200,42.3 220,42.2 240,42.2 260,42.2 280,42.5 300,42.8 320,43.2 340,43.7 360,44.3 380,45.0 400,45.8 420,46.7 440,47.6 460,48.4 480,49.2 500,49.9 520,50.4 540,50.5 560,50.4 580,49.9 600,49.0 620,47.7 640,46.1 660,44.2 680,42.0 700,39.8 720,37.6 740,35.5 760,33.9 780,32.7 800,32.1 820,32.2 840,33.1 860,34.9 880,37.3 900,40.5 920,44.1 940,48.1 960,52.3 980,56.3 1000,59.9 1020,63.0 1040,65.2 1060,66.3 1080,66.4 1100,65.2 1120,62.9 1140,59.4 1160,55.0 1180,49.8 1200,44.2"/></svg></div>
+
+    <!-- ================= 15 PRINCÍPIOS (texto e ordem do grupo) ================= -->
+    <section class="section principles-section" id="principios">
+      <div class="container">
+        <div class="lede">
+          <span class="eyebrow" data-en="Co-development principles">Princípios de co-desenvolvimento</span>
+          <h2 class="display" data-en-html="Fifteen principles <em>we answer to</em>">Quinze princípios <em>pelos quais respondemos</em></h2>
+        </div>
+        <ol class="ed-list" id="principlesGrid">
+          <li>
+            <span class="ed-num">01</span>
+            <div>
+              <h3 data-en="Introduction and transparency">Apresentação e transparência</h3>
+              <p data-en="Introduce ourselves and understand the context: people, institution, discipline, objective and language.">Apresentar-se e entender o contexto: pessoas, instituição, disciplina, objetivo e linguagem.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">02</span>
+            <div>
+              <h3 data-en="Self-determination and local governance">Autodeterminação e governança local</h3>
+              <p data-en="Respect each community&#x27;s protocol and governance; a letter to its association; contact with FUNAI, ICMBio and state bodies; align needs with quilombola, riverine and other communities.">Respeitar o protocolo e a governança de cada comunidade; carta para a associação; contato com FUNAI, ICMBio e órgãos estaduais; alinhar necessidades com comunidades quilombolas, ribeirinhas e outras.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">03</span>
+            <div>
+              <h3 data-en="Free, prior, informed and continuous consent">Consentimento livre, prévio, informado e contínuo</h3>
+              <p data-en="Respect collective and individual consent processes, including the right to refuse, stop or renegotiate.">Respeitar os processos coletivos e individuais de consentimento, incluindo o direito de recusar, interromper ou renegociar.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">04</span>
+            <div>
+              <h3 data-en="Ethical and institutional responsibility">Responsabilidade ética e institucional</h3>
+              <p data-en="Review by the research ethics system before any work with communities.">Avaliação pelo sistema de ética em pesquisa antes de qualquer trabalho com as comunidades.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">05</span>
+            <div>
+              <h3 data-en="Co-construction of the research">Coconstrução da pesquisa</h3>
+              <p data-en="Conversation first: what is the concern, the need, the roles; approach the community&#x27;s leader or cacique.">Conversa primeiro: qual é a preocupação, a necessidade, os papéis; procurar a liderança ou o cacique.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">06</span>
+            <div>
+              <h3 data-en="Active listening and epistemic humility">Escuta ativa e humildade epistêmica</h3>
+              <p data-en="Listen to the demands and problems people live with: air, water, mercury, territory, health.">Escutar as demandas e os problemas vividos pelos povos: ar, água, mercúrio, território, saúde.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">07</span>
+            <div>
+              <h3 data-en="Continuity and reciprocity">Continuidade e reciprocidade</h3>
+              <p data-en="Continuous, long-term work that builds credibility and trust.">Trabalho contínuo, de longa duração, que constrói credibilidade e confiança.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">08</span>
+            <div>
+              <h3 data-en="Epistemic justice">Justiça epistêmica</h3>
+              <p data-en="Co-authorship, attribution and credit, fair pay and equitable sharing of benefits.">Coautoria, atribuição e crédito, remuneração justa e repartição equitativa dos benefícios.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">09</span>
+            <div>
+              <h3 data-en="Respect for linguistic diversity">Respeito à diversidade linguística</h3>
+              <p data-en="Work in the community&#x27;s language.">Trabalhar na língua da comunidade.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">10</span>
+            <div>
+              <h3 data-en="A book for the community">Um livro para a comunidade</h3>
+              <p data-en="Return the results in a form the community can keep.">Devolver os resultados em uma forma que a comunidade possa guardar.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">11</span>
+            <div>
+              <h3 data-en="Bring communities to the conferences">Levar as comunidades aos congressos</h3>
+              <p data-en="Communities present at national and international conferences: the world sees ancestral knowledge.">Presença das comunidades em congressos nacionais e internacionais: o mundo vê o conhecimento ancestral.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">12</span>
+            <div>
+              <h3 data-en="Guide and bulletin">Guia e boletim</h3>
+              <p data-en="Accessible materials to share the work.">Materiais acessíveis para compartilhar o trabalho.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">13</span>
+            <div>
+              <h3 data-en="Care to do no harm">Cuidado de não causar danos</h3>
+              <p data-en="Weigh the risks before acting, and stop if harm appears.">Avaliar os riscos antes de agir e parar se houver dano.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">14</span>
+            <div>
+              <h3 data-en="Sovereignty over data and knowledge">Soberania dos dados e do conhecimento</h3>
+              <p data-en="The community decides about its data and knowledge: who keeps it, who has access, what is published.">A comunidade decide sobre os seus dados e saberes: quem guarda, quem acessa, o que se publica.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">15</span>
+            <div>
+              <h3 data-en="Validation by the community">Validação da comunidade</h3>
+              <p data-en="Results and materials go out only after the community has validated them.">Resultados e materiais só saem depois de validados pela comunidade.</p>
+            </div>
+          </li>
+        </ol>
+        <p class="principles-more"><button class="btn btn-ghost-dark" type="button" id="principlesToggle" aria-expanded="false"
+            data-en="See all 15 principles">Ver os 15 princípios</button></p>
+        <p class="fine" data-en="These principles are alive: they change as communities take part in writing them.">
+          Estes princípios são vivos: mudam à medida que as comunidades participam da sua redação.</p>
+      </div>
+    </section>
+
+    <!-- ================= SETE PASSOS, DO CONVITE À CONTINUIDADE ================= -->
+    <section class="section path-section" id="escuta">
+      <div class="container path-grid">
+        <div class="lede path-lede">
+          <span class="eyebrow on-dark" data-en="How it works">Como funciona</span>
+          <h2 class="display" data-en-html="Seven steps, <em>from invitation to continuity</em>">Sete passos, <em>do convite à continuidade</em></h2>
+          <p data-en="From the first invitation to the day the community carries on by itself. Each step waits for the one before it.">
+            Do primeiro convite ao dia em que a comunidade segue sozinha. Cada passo espera o anterior.</p>
+          <a class="text-link on-dark" href="#governanca" data-en="Who decides ↓">Quem decide ↓</a>
+        </div>
+        <ol class="path">
+          <li class="is-bookend">
+            <span class="path-num">00</span>
+            <div>
+              <span class="path-tag" data-en="Invitation">Convite</span>
+              <h3 data-en="Invitation &amp; Consent">Convite e Consentimento</h3>
+              <p data-en="Nothing starts without the community&#x27;s invitation or agreement, through its own ways of deciding and its consultation protocol. Consent is continuous: it can be refused, stopped or renegotiated.">Nada começa sem convite ou aceite da comunidade, pelas suas próprias formas de decisão e pelo seu protocolo de consulta. O consentimento é contínuo: pode ser recusado, interrompido ou renegociado.</p>
+            </div>
+          </li>
+          <li class="">
+            <span class="path-num">01</span>
+            <div>
+              <span class="path-tag" data-en="Diagnosis">Diagnóstico</span>
+              <h3 data-en="Diagnosis with the Community">Diagnóstico com a Comunidade</h3>
+              <p data-en="Conversations and forms made with the community, not about it. The questions are agreed beforehand, and collection starts only after consent and ethics review.">Conversas e formulários feitos com a comunidade, não sobre ela. As perguntas são combinadas antes, e a coleta só começa depois do consentimento e da avaliação ética.</p>
+            </div>
+          </li>
+          <li class="">
+            <span class="path-num">02</span>
+            <div>
+              <span class="path-tag" data-en="Worldview">Cosmovisão</span>
+              <h3 data-en="Local Knowledge">Saberes Locais</h3>
+              <p data-en="The community decides what it wants to share about how it reads the air, the waters and the forest. Whatever is recorded stays with the community.">A comunidade decide o que quer compartilhar sobre como lê o ar, as águas e a floresta. O que for registrado fica com ela.</p>
+            </div>
+          </li>
+          <li class="">
+            <span class="path-num">03</span>
+            <div>
+              <span class="path-tag" data-en="Co-creation">Co-criação</span>
+              <h3 data-en="Joint Development">Desenvolvimento em Conjunto</h3>
+              <p data-en="We start from a question the community wants answered, not from the sensor, and build around the people in the community who already work with technology.">Partimos de uma pergunta que a comunidade quer responder, não do sensor, e construímos em torno de quem, na comunidade, já trabalha com tecnologia.</p>
+            </div>
+          </li>
+          <li class="">
+            <span class="path-num">04</span>
+            <div>
+              <span class="path-tag" data-en="Booklet">Cartilha</span>
+              <h3 data-en="Booklet, Guide &amp; Videos">Cartilha, Guia e Vídeos</h3>
+              <p data-en="Materials in the community&#x27;s language, validated by it, with image consent from each person who appears.">Materiais na língua da comunidade, validados por ela, com autorização de imagem de cada pessoa que aparece.</p>
+            </div>
+          </li>
+          <li class="">
+            <span class="path-num">05</span>
+            <div>
+              <span class="path-tag" data-en="Website &amp; support">Site e apoio</span>
+              <h3 data-en="Website &amp; Support">Site e Apoio</h3>
+              <p data-en="The community decides how it appears and who is invited to give support. No funder gains rights over data or territory.">A comunidade decide como aparece e quem é convidado a apoiar. Nenhum financiador ganha direito sobre dados ou território.</p>
+            </div>
+          </li>
+          <li class="is-bookend">
+            <span class="path-num">06</span>
+            <div>
+              <span class="path-tag" data-en="Continuity">Continuidade</span>
+              <h3 data-en="After the Project">Depois do Projeto</h3>
+              <p data-en="Before finishing, we agree who keeps the data, who maintains the equipment, power and connectivity, and how the community carries on autonomously.">Antes de terminar, combinamos quem guarda os dados, quem mantém os equipamentos, a energia e a conectividade, e como a comunidade segue com autonomia.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- OSIBAR-GOV:START -->
+    <section class="section gov-section" id="governanca">
+      <div class="container">
+        <div class="lede lede-split">
+          <div>
+            <span class="eyebrow" data-en="Who decides">Quem decide</span>
+            <h2 class="display" data-en-html="Those who live in the territory <em>decide</em>">Quem vive no território <em>decide</em></h2>
+            <p data-en="Our founding charter puts communities in charge, from the veto to the budget.">
+              Nossa carta de fundação coloca as comunidades no comando, do veto ao orçamento.</p>
+          </div>
+          <a class="btn btn-ghost-dark" href="carta.html" data-en="Read the full charter →">Ler a carta completa →</a>
+        </div>
+
+        <div class="gov-diagram">
+          <ol class="gov-chain">
+            <li class="gov-node">
+              <h3 data-en="Partner communities">Comunidades parceiras</h3>
+              <p data-en="They decide in their own way, through their own forms of decision, and appoint those who represent them.">Decidem do seu jeito, pelas suas próprias formas de decisão, e indicam quem as representa.</p>
+            </li>
+            <li class="gov-node is-core">
+              <h3 data-en="Council of Communities">Conselho das Comunidades</h3>
+              <p data-en="Holds a veto over what happens in the territory, approves the budget and decides which funders are accepted.">Tem veto sobre o que acontece no território, aprova o orçamento e decide quais financiadores são aceitos.</p>
+            </li>
+            <li class="gov-node">
+              <h3 data-en="Executive coordination">Coordenação executiva</h3>
+              <p data-en="At least three people, at least one Indigenous or from a traditional community. Runs the work and answers for it.">No mínimo três pessoas, ao menos uma indígena ou de comunidade tradicional. Conduz o trabalho e presta contas.</p>
+            </li>
+          </ol>
+          <div class="gov-side">
+            <span class="eyebrow" data-en="Who keeps watch">Quem vigia</span>
+            <ul class="gov-checks">
+            <li>
+              <h3 data-en="Listening circle">Roda de escuta</h3>
+              <p data-en="Two independent people receive complaints in any language, including by voice, and can suspend an activity.">Duas pessoas independentes recebem reclamações em qualquer língua, inclusive por voz, e podem suspender uma atividade.</p>
+            </li>
+            <li>
+              <h3 data-en="Fiscal council">Conselho fiscal</h3>
+              <p data-en="Examines the accounts every year; from the second year there is also an external audit.">Examina as contas todo ano; a partir do segundo ano, há também auditoria externa.</p>
+            </li>
+            <li>
+              <h3 data-en="General assembly">Assembleia geral</h3>
+              <p data-en="Approves the accounts and elects the coordination. It cannot change the core rules without the Council of Communities.">Aprova as contas e elege a coordenação. Não muda as regras centrais sem o Conselho das Comunidades.</p>
+            </li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sub-display" data-en="Six rules that hold it together">Seis regras que sustentam tudo</h3>
+        <ol class="ed-list ed-list-3">
+          <li>
+            <span class="ed-num">01</span>
+            <div>
+              <h3 data-en="Invitation before anything">Convite antes de tudo</h3>
+              <p data-en="Work starts only with the community&#x27;s invitation or agreement. The first phase is listening, has its own budget and can end in “no”.">O trabalho só começa com convite ou aceite da comunidade. A primeira fase é de escuta, tem orçamento próprio e pode terminar em “não”.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">02</span>
+            <div>
+              <h3 data-en="Council of Communities">Conselho das Comunidades</h3>
+              <p data-en="Each partner community appoints its representatives. The council has a veto over what happens in the territory, approves the budget and decides which funders are accepted.">Cada comunidade parceira indica seus representantes. O conselho tem veto sobre o que acontece no território, aprova o orçamento e decide quais financiadores são aceitos.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">03</span>
+            <div>
+              <h3 data-en="The community&#x27;s data">Dados da comunidade</h3>
+              <p data-en="The data belong to the community. The first copy sits on storage it controls, and Osibar holds a copy only under a licence the community can end.">Os dados são da comunidade. A primeira cópia fica em armazenamento controlado por ela, e o Osibar só guarda cópia com licença que a comunidade pode encerrar.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">04</span>
+            <div>
+              <h3 data-en="The question before the technology">A pergunta antes da tecnologia</h3>
+              <p data-en="No product or supplier has a head start. Anyone with an interest in a device declares it and takes no part in the decision.">Nenhum produto ou fornecedor sai na frente. Quem tem interesse em um aparelho declara e não participa da decisão.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">05</span>
+            <div>
+              <h3 data-en="Listening circle">Roda de escuta</h3>
+              <p data-en="Two independent people receive complaints in any language, including by voice message, and can suspend an activity.">Duas pessoas independentes recebem reclamações em qualquer língua, inclusive por mensagem de voz, e podem suspender uma atividade.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ed-num">06</span>
+            <div>
+              <h3 data-en="Sunset">Prazo final</h3>
+              <p data-en="If no community invites Osibar and ratifies the charter within eighteen months, Osibar closes, publishes what it learned and returns what it has not spent.">Se nenhuma comunidade convidar e ratificar a carta em dezoito meses, o Osibar se encerra, publica o que aprendeu e devolve o que não gastou.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section pilot-section" id="piloto">
+      <div class="container">
+        <div class="pilot-head">
+          <div>
+            <span class="eyebrow" data-en="The first step · one listening year">O primeiro passo · um ano de escuta</span>
+            <p class="pilot-figure" data-en="R$ 404k">R$ 404 mil</p>
+          </div>
+          <p class="pilot-copy" data-en="That is what a year of listening with one community costs: twelve months, no equipment bought, and more than half of the budget in the community's hands. At the end the community says yes or no, and both count as a result.">
+            É o que custa um ano de escuta com uma comunidade: doze meses, sem compra de equipamento, e mais da metade
+            do orçamento nas mãos da comunidade. No fim, ela diz sim ou não, e os dois contam como resultado.</p>
+        </div>
+        <div class="bigbar" role="img" aria-label="Divisão do orçamento do ano de escuta"><span class="seg seg0" style="flex:0.5204"></span><span class="seg seg1" style="flex:0.1312"></span><span class="seg seg2" style="flex:0.1598"></span><span class="seg seg3" style="flex:0.0582"></span><span class="seg seg4" style="flex:0.1304"></span></div>
+        <ul class="bigbar-legend">
+            <li><i class="seg0"></i><span data-en="Community-controlled">Controlado pela comunidade</span><b data-en="52% · R$ 210k">52% · R$ 210 mil</b></li>
+            <li><i class="seg1"></i><span data-en="Co-creation programme">Programa de co-criação</span><b data-en="13% · R$ 53k">13% · R$ 53 mil</b></li>
+            <li><i class="seg2"></i><span data-en="Core team">Equipe</span><b data-en="16% · R$ 65k">16% · R$ 65 mil</b></li>
+            <li><i class="seg3"></i><span data-en="Organisation">Organização</span><b data-en="6% · R$ 24k">6% · R$ 24 mil</b></li>
+            <li><i class="seg4"></i><span data-en="Host fee and contingency">Taxa da anfitriã e contingência</span><b data-en="13% · R$ 53k">13% · R$ 53 mil</b></li>
+        </ul>
+        <div class="pilot-foot">
+          <ul class="pillar-bullets">
+            <li data-en="At least 40% of each year&#x27;s spending is controlled by communities or paid directly to them.">No mínimo 40% do gasto de cada ano é controlado pelas comunidades ou pago diretamente a elas.</li>
+            <li data-en="The sustainment fund is set aside before equipment is bought and handed over with it.">O fundo de sustentação é separado antes da compra do equipamento e entregue junto com ele.</li>
+            <li data-en="Indirect costs at or below 15%; the highest salary is no more than three times the lowest.">Custos indiretos de até 15%; o maior salário não passa de três vezes o menor.</li>
+            <li data-en="Accounts published every year and presented in each community, in its language.">Contas publicadas todo ano e apresentadas em cada comunidade, na língua dela.</li>
+            <li data-en="No funder obtains rights over data, access to a territory or a say in a community&#x27;s decisions.">Nenhum financiador obtém direitos sobre dados, acesso a território ou voz nas decisões da comunidade.</li>
+          </ul>
+          <div>
+            <p class="fine" data-en="After a yes, three years of co-creation cost between R$ 2.4 million and R$ 4.8 million, depending on how many communities take part.">
+              Depois do sim, três anos de co-criação custam entre R$ 2,4 milhões e R$ 4,8 milhões, conforme o número de comunidades.</p>
+            <p><a class="btn btn-forest" href="modelo.html" data-en="See the budget line by line →">Ver o orçamento linha por linha →</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section support-section" id="apoie">
+      <div class="container">
+        <div class="lede">
+          <span class="eyebrow on-dark" data-en="Take part">Faça parte</span>
+          <h2 class="display" data-en-html="Four ways to <em>begin with us</em>">Quatro jeitos de <em>começar com a gente</em></h2>
+          <p data-en="Osibar begins with an invitation and with people willing to back a year of listening. Choose your way in.">
+            O Osibar começa com um convite e com gente disposta a sustentar um ano de escuta. Escolha o seu caminho.</p>
+        </div>
+        <div class="support-grid">
+          <article class="support-main">
+            <span class="way-who" data-en="Funders and donors">Financiadores e doadores</span>
+            <h3 data-en="Fund the listening year">Financie o ano de escuta</h3>
+            <p data-en="R$ 404 thousand pays for a whole year with one community. We record your pledge now and take money only once a host organisation is in place to hold it.">R$ 404 mil pagam um ano inteiro com uma comunidade. Registramos o seu compromisso agora e só recebemos recursos quando houver uma organização anfitriã para guardá-los.</p>
+            <a class="btn btn-forest btn-lg js-contact" href="#contato" data-subject="Compromisso de apoio" data-en="Pledge your support">Registrar um compromisso de apoio</a>
+            <div class="money-care">
+              <strong data-en="How we look after money">Como cuidamos do dinheiro</strong>
+              <ul>
+            <li data-en="Held by a host organisation, never by individuals">Recebido por uma organização anfitriã, nunca por pessoas</li>
+            <li data-en="At least 40% controlled by communities">No mínimo 40% controlado pelas comunidades</li>
+            <li data-en="Accounts published and presented in each community">Contas publicadas e apresentadas em cada comunidade</li>
+            <li data-en="The Council of Communities can refuse any source">O Conselho das Comunidades pode recusar qualquer fonte</li>
+              </ul>
+            </div>
+          </article>
+          <ul class="support-side">
+            <li>
+              <span class="way-who" data-en="Communities">Comunidades</span>
+              <h3 data-en="Invite Osibar">Convide o Osibar</h3>
+              <p data-en="Your community decides whether, when and how. The conversation happens at your pace, in your language, and it can end in no.">Sua comunidade decide se, quando e como. A conversa acontece no tempo de vocês, na língua de vocês, e pode terminar em não.</p>
+              <a class="text-link on-dark js-contact" href="#contato" data-subject="Convite de uma comunidade" data-en="Talk to us →">Fale com a gente →</a>
+            </li>
+            <li>
+              <span class="way-who" data-en="Organisations">Organizações</span>
+              <h3 data-en="Host us">Seja nossa anfitriã</h3>
+              <p data-en="We are looking for an organisation with a history in the Amazon to house the first year: hold the funds, employ people and account for them alongside us. The final choice is made with the first community.">Procuramos uma organização com história na Amazônia para abrigar o primeiro ano: receber recursos, contratar pessoas e prestar contas junto com a gente. A escolha final é feita com a primeira comunidade.</p>
+              <a class="text-link on-dark js-contact" href="#contato" data-subject="Organização anfitriã" data-en="Talk about hosting →">Conversar sobre a acolhida →</a>
+            </li>
+            <li>
+              <span class="way-who" data-en="People with a skill">Pessoas com um ofício</span>
+              <h3 data-en="Offer what you know">Ofereça o que você sabe</h3>
+              <p data-en="Law, accounting, translation, electronics, networks, communications. The work starts remotely: no one enters a territory without an invitation.">Direito, contabilidade, tradução, eletrônica, redes, comunicação. O trabalho começa à distância: ninguém entra em um território sem convite.</p>
+              <a class="text-link on-dark js-contact" href="#contato" data-subject="Oferta de conhecimento" data-en="Offer a skill →">Oferecer um ofício →</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- OSIBAR-GOV:END -->
+
+    <div class="roots-divider"><svg class="roots" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polyline class="r0" points="0,36.6 20,37.0 40,38.0 60,39.5 80,41.4 100,43.6 120,46.1 140,48.7 160,51.2 180,53.6 200,55.6 220,57.1 240,58.0 260,58.2 280,57.7 300,56.5 320,54.5 340,52.0 360,49.0 380,45.7 400,42.3 420,38.9 440,35.8 460,33.1 480,31.0 500,29.7 520,29.2 540,29.5 560,30.7 580,32.6 600,35.3 620,38.4 640,41.9 660,45.6 680,49.2 700,52.5 720,55.4 740,57.7 760,59.3 780,60.0 800,60.0 820,59.1 840,57.6 860,55.3 880,52.6 900,49.6 920,46.5 940,43.4 960,40.5 980,38.0 1000,36.0 1020,34.6 1040,33.8 1060,33.6 1080,34.1 1100,35.1 1120,36.6 1140,38.5 1160,40.5 1180,42.7 1200,44.8"/><polyline class="r1" points="0,45.2 20,48.8 40,52.0 60,54.1 80,54.7 100,53.8 120,51.4 140,48.0 160,44.0 180,40.2 200,37.1 220,35.3 240,35.1 260,36.5 280,39.2 300,42.9 320,46.8 340,50.4 360,53.1 380,54.5 400,54.3 420,52.6 440,49.7 460,46.2 480,42.6 500,39.5 520,37.4 540,36.5 560,37.1 580,38.9 600,41.5 620,44.6 640,47.6 660,50.0 680,51.5 700,51.9 720,51.1 740,49.5 760,47.2 780,44.8 800,42.6 820,40.9 840,40.0 860,40.0 880,40.8 900,42.1 920,43.8 940,45.5 960,46.9 980,47.9 1000,48.3 1020,48.2 1040,47.6 1060,46.6 1080,45.5 1100,44.5 1120,43.7 1140,43.2 1160,43.0 1180,43.2 1200,43.6"/><polyline class="r2" points="0,71.0 20,71.6 40,69.9 60,66.2 80,60.9 100,54.4 120,47.4 140,40.4 160,34.1 180,28.9 200,25.3 220,23.4 240,23.5 260,25.3 280,28.6 300,33.1 320,38.3 340,43.7 360,48.9 380,53.3 400,56.8 420,59.1 440,60.0 460,59.6 480,58.0 500,55.5 520,52.4 540,48.9 560,45.5 580,42.4 600,39.9 620,38.0 640,37.0 660,36.7 680,37.2 700,38.2 720,39.7 740,41.4 760,43.2 780,44.9 800,46.4 820,47.5 840,48.3 860,48.7 880,48.8 900,48.6 920,48.1 940,47.4 960,46.6 980,45.8 1000,45.0 1020,44.2 1040,43.5 1060,42.8 1080,42.4 1100,42.0 1120,41.9 1140,42.1 1160,42.4 1180,43.1 1200,44.0"/><polyline class="r0" points="0,51.8 20,45.8 40,40.2 60,36.0 80,33.9 100,34.3 120,36.8 140,40.8 160,45.2 180,49.1 200,51.8 220,52.8 240,52.2 260,50.1 280,47.3 300,44.4 320,41.9 340,40.4 360,40.0 380,40.7 400,42.1 420,43.9 440,45.7 460,47.1 480,47.9 500,48.0 520,47.5 540,46.6 560,45.5 580,44.4 600,43.5 620,42.9 640,42.8 660,43.1 680,43.8 700,44.8 720,45.8 740,46.8 760,47.5 780,47.7 800,47.4 820,46.4 840,45.1 860,43.5 880,42.0 900,40.9 920,40.6 940,41.3 960,43.0 980,45.3 1000,48.0 1020,50.3 1040,51.8 1060,51.9 1080,50.4 1100,47.5 1120,43.7 1140,39.8 1160,36.5 1180,34.8 1200,35.2"/><polyline class="r1" points="0,42.7 20,42.2 40,42.1 60,42.4 80,42.9 100,43.6 120,44.4 140,45.1 160,45.7 180,46.2 200,46.5 220,46.7 240,46.6 260,46.4 280,46.0 300,45.5 320,45.0 340,44.4 360,43.8 380,43.4 400,43.0 420,42.9 440,43.0 460,43.4 480,44.1 500,45.0 520,46.0 540,47.1 560,48.0 580,48.7 600,49.0 620,48.9 640,48.1 660,46.9 680,45.2 700,43.3 720,41.4 740,39.7 760,38.5 780,38.0 800,38.3 820,39.6 840,41.7 860,44.4 880,47.4 900,50.4 920,53.0 940,54.7 960,55.4 980,54.8 1000,53.0 1020,50.0 1040,46.2 1060,42.1 1080,38.1 1100,34.7 1120,32.4 1140,31.6 1160,32.3 1180,34.7 1200,38.4"/></svg></div>
+
+    <!-- ================= DE ONDE VIEMOS + QUEM SOMOS ================= -->
+    <section class="section origin-section" id="origem">
+      <div class="container origin-grid">
+        <div>
+          <span class="eyebrow" data-en="Where we come from">De onde viemos</span>
+          <h2 class="display" data-en-html="Born on the banks <em>of the Tapajós</em>">Nascido às margens <em>do Tapajós</em></h2>
+        </div>
+        <div class="origin-text">
+          <p data-en="Osibar began in Alter do Chão, Pará, in December 2026. Seven people from Brazil and the United Kingdom met at a workshop on bringing ancestral Indigenous knowledge and scientific technologies into dialogue to monitor Amazonian sociobiodiversity.">
+            O Osibar começou em Alter do Chão, no Pará, em dezembro de 2026. Sete pessoas do Brasil e do Reino Unido se
+            encontraram em uma oficina sobre como colocar em diálogo os saberes ancestrais indígenas e as tecnologias
+            científicas para monitorar a sociobiodiversidade amazônica.</p>
+          <p data-en="We took one idea from that week and built everything else around it: the aim is not to introduce new technology into a community, but to let different ways of knowing inform one another, with the community defining the priorities.">
+            Daquela semana levamos uma ideia, e construímos todo o resto em volta dela: o objetivo não é introduzir
+            tecnologia nova em uma comunidade, e sim deixar que diferentes formas de conhecer informem umas às outras,
+            com a comunidade definindo as prioridades.</p>
+          <p data-en="We call ourselves Grupo Taperebá, after the Amazonian fruit.">
+            Nós nos chamamos Grupo Taperebá, como a fruta amazônica.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section people-section" id="equipe">
+      <div class="container">
+        <div class="lede">
+          <span class="eyebrow" data-en="Who we are">Quem somos</span>
+          <h2 class="display" data-en-html="Grupo Taperebá, <em>the people behind Osibar</em>">Grupo Taperebá, <em>as pessoas por trás do Osibar</em></h2>
+          <p data-en="An intercultural and horizontal collective of Indigenous and non-Indigenous researchers, scientists and technologists.">
+            Um coletivo intercultural e horizontal de pesquisadoras e pesquisadores indígenas e não indígenas,
+            cientistas e tecnólogos.</p>
+        </div>
+        <ul class="people">
+          <li>
+            <img src="assets/people/sm/andreza.jpg" width="112" height="112" alt="Andreza Carvalho Ferreira" loading="lazy">
+            <h3>Andreza Carvalho Ferreira</h3>
+            <span class="person-role" data-en="Overall integration">Integração geral</span>
+            <span class="person-affil" data-en="INPA · Amazonia">INPA · Amazônia</span>
+            <p data-en="Socio-environmental research, community dialogue, and territorial validation in Amazonia.">Pesquisa socioambiental, diálogo comunitário e articulação territorial na Amazônia.</p>
+          </li>
+          <li>
+            <img src="assets/people/sm/augusto.jpg" width="112" height="112" alt="Augusto Motta" loading="lazy">
+            <h3>Augusto Motta</h3>
+            <span class="person-role" data-en="Finance and website">Financeiro e site</span>
+            <span class="person-affil">UFPA</span>
+            <p data-en="Open environmental technologies, IoT systems, and collaborative community networks.">Tecnologias ambientais abertas, sistemas IoT e redes colaborativas com territórios.</p>
+          </li>
+          <li>
+            <img src="assets/people/sm/cristian.jpg" width="112" height="112" alt="Cristian Heredia Ligorria" loading="lazy">
+            <h3>Cristian Heredia Ligorria</h3>
+            <span class="person-role" data-en="Co-development">Co-desenvolvimento</span>
+            <span class="person-affil">UWE Bristol</span>
+            <p data-en="Climate law, socio-environmental safeguards, and public policy integration.">Direito climático, salvaguardas socioambientais e integração com políticas públicas.</p>
+          </li>
+          <li>
+            <img src="assets/people/sm/donald.jpg" width="112" height="112" alt="Donald Manigat" loading="lazy">
+            <h3>Donald Manigat</h3>
+            <span class="person-role" data-en="Brand">Marca</span>
+            <span class="person-affil">CAPACREAM / UNIFAP</span>
+            <p data-en="Intercultural communication, visual language, and socio-biodiversity in Amazonia.">Comunicação intercultural, linguagem acessível e sociobiodiversidade amazônica.</p>
+          </li>
+          <li>
+            <img src="assets/people/sm/james.jpg" width="112" height="112" alt="James Ball" loading="lazy">
+            <h3>James Ball</h3>
+            <span class="person-role" data-en="Co-development">Co-desenvolvimento</span>
+            <span class="person-affil" data-en="University of Cambridge">Universidade de Cambridge</span>
+            <p data-en="Ecological monitoring, open science, and dialogue between scientific and local knowledge.">Monitoramento ecológico, ciência aberta e diálogo entre dados e saberes locais.</p>
+          </li>
+          <li>
+            <img src="assets/people/sm/lais.jpg" width="112" height="112" alt="Laís Ferreira Maia" loading="lazy">
+            <h3>Laís Ferreira Maia</h3>
+            <span class="person-role" data-en="Co-development">Co-desenvolvimento</span>
+            <span class="person-affil" data-en="University of Bristol">Universidade de Bristol</span>
+            <p data-en="Participatory methodologies, collaborative networks, and ethical co-development.">Metodologias participativas, redes colaborativas e co-desenvolvimento ético.</p>
+          </li>
+          <li>
+            <img src="assets/people/sm/yuri.jpg" width="112" height="112" alt="Yuri Kuikuru" loading="lazy">
+            <h3>Yuri Kuikuru</h3>
+            <span class="person-role" data-en="Overall integration">Integração geral</span>
+            <span class="person-affil" data-en="Kuikuro People / UFRGS">Povo Kuikuro / UFRGS</span>
+            <p data-en="Indigenous knowledge, cosmovision, territorial autonomy, and inter-community articulation.">Saberes indígenas, cosmovisão, autonomia territorial e articulação entre aldeias.</p>
+          </li>
+          <li class="people-open">
+            <span class="people-open-mark" aria-hidden="true"></span>
+            <h3 data-en="This place is kept open">Este lugar fica aberto</h3>
+            <span class="person-role" data-en="By invitation">A convite</span>
+            <p data-en="For the communities that invite us and choose to be part of this, on their own terms.">Para as comunidades que nos convidarem e quiserem fazer parte, nos termos delas.</p>
+          </li>
+        </ul>
+        <p class="fine" data-en="Roles as the group set them on 9 December 2026.">Papéis como o grupo definiu em 9 de dezembro de 2026.</p>
+      </div>
+    </section>
+
+    <section class="section status-section" id="onde-estamos">
+      <div class="container">
+        <div class="status-panel">
+          <div class="status-track">
+            <small data-en="Where we are today">Onde estamos hoje</small>
+            <ol>
+              <li class="is-done">
+                <strong data-en="Proposal, charter and budget">Proposta, carta e orçamento</strong>
+                <span data-en="Published and open to change">Publicados e abertos a mudança</span>
+              </li>
+              <li>
+                <strong data-en="Invitation from a community">Convite de uma comunidade</strong>
+                <span data-en="The next step, and not ours to take">É o próximo passo, e não depende de nós</span>
+              </li>
+              <li>
+                <strong data-en="Host organisation">Organização anfitriã</strong>
+                <span data-en="We are looking for one">Procuramos uma</span>
+              </li>
+              <li>
+                <strong data-en="Funding for the listening year">Financiamento do ano de escuta</strong>
+                <span data-en="Open to pledges of support">Aberto a compromissos de apoio</span>
+              </li>
+            </ol>
+          </div>
+          <p class="status-copy"
+            data-en="Osibar was born in December 2026 and is at the very beginning. We have announced no partner communities, we hold no funds and we are not yet a registered organisation. The principles and the charter are drafts: they take effect only when the first community that invites us has changed and ratified them. Budget figures are estimates.">
+            O Osibar nasceu em dezembro de 2026 e está no começo. Não anunciamos comunidades parceiras, não temos
+            recursos em caixa e ainda não somos uma organização registrada. Os princípios e a carta são rascunhos:
+            só passam a valer quando a primeira comunidade que nos convidar os alterar e ratificar. Os valores do
+            orçamento são estimativas.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= RODAPÉ COM CARTÕES DE CONTATO ================= -->
+  <footer class="site-footer" id="contato">
+    <div class="container">
+      <div class="footer-contact-cards footer-contact-one">
+        <div class="f-card">
+          <small data-en="Talk to us">Fale com a gente</small>
+          <strong data-en="A community, a funder, a host, or someone with a skill to offer">Comunidade, financiador,
+            anfitriã ou alguém com um ofício a oferecer</strong>
+          <span data-en="We answer in Portuguese or English. If you think we got something wrong, we want to hear that too.">Respondemos
+            em português ou inglês. Se você acha que erramos em alguma coisa, também queremos ouvir.</span>
+          <a class="btn btn-ochre js-contact" href="#apoie" data-subject="Osibar" data-en="Write to us">Escreva para nós</a>
+        </div>
+      </div>
+
+      <p class="prototype-note"
+        data-en="This site's look, name and images can be changed by the first community that invites us.">
+        O visual, o nome e as imagens deste site podem ser mudados pela primeira comunidade que nos convidar.</p>
+      <div class="footer-bottom">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <img src="assets/logo-96.png" alt="Osibar"
+            style="width:36px; height:36px; border-radius:8px; object-fit:contain; background:rgba(244,240,229,0.95); padding:2px;">
+          <div>
+            <strong style="color:var(--bg-cream);" data-en="Osibar · Grupo Taperebá">Osibar · Grupo Taperebá</strong> · <span data-en="Community, traditional knowledge and technology, listening in that order.">Comunidade,
+              saberes tradicionais e tecnologia, nessa ordem de escuta.</span>
+          </div>
+        </div>
+        <div style="display:flex; gap:18px; flex-wrap:wrap;">
+          <a href="#ideia" data-en="Mission">Missão</a>
+          <a href="#principios" data-en="Principles">Princípios</a>
+          <a href="#governanca" data-en="Who decides">Quem decide</a>
+          <a href="#apoie" data-en="Support">Apoie</a>
+          <a href="carta.html" data-en="Charter">Carta</a>
+          <a href="modelo.html" data-en="Budget">Orçamento</a>
+          <a href="materiais.html" data-en="Materials">Materiais</a>
+          <a href="#topo" data-en="Back to top ↑">Voltar ao topo ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX PARA IMAGENS DO DTPRO AIR MINI -->
+  <dialog class="contact-dialog" id="contactDialog" aria-labelledby="contactDialogTitle">
+    <h2 id="contactDialogTitle" data-en="Our contact channel opens soon">Nosso canal de contato abre em breve</h2>
+    <p data-en="We are setting up one address for communities, funders, hosts and volunteers. Please come back in a few days.">
+      Estamos preparando um endereço único para comunidades, financiadores, anfitriãs e voluntários. Volte em
+      alguns dias.</p>
+    <button class="btn btn-forest" type="button" id="closeContactDialog" data-en="Close">Fechar</button>
+  </dialog>
+
+  <dialog class="lightbox" id="mediaDialog" aria-label="Imagem ampliada">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:14px;">
+      <strong style="font-size:14px;" data-en="Visual Guide · DTPro Air Mini">Guia Visual · DTPro Air Mini</strong>
+      <button class="btn btn-ghost-dark" type="button" id="closeMediaDialog" style="padding:6px 14px;"
+        data-en="Close ×">Fechar ×</button>
+    </div>
+    <div
+      style="background:var(--bg-cream); border-radius:var(--radius-md); padding:18px; display:grid; place-items:center;">
+      <img id="mediaDialogImg" src="" alt="" style="max-height:64vh; width:auto; object-fit:contain;">
+    </div>
+    <p id="mediaDialogCaption" style="margin-top:12px; font-size:13.5px; color:var(--ink-muted);"></p>
+  </dialog>
+
+  <script src="app.js?v=20"></script>
+</body>
+
+</html>
