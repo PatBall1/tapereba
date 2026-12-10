@@ -129,3 +129,23 @@ footer a:hover{color:#fff}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.principles>li{transition:none}}
 @media print{header.top{position:static}.hero{background:none;color:#000}.hero .roots,.hero .wave{display:none}details>*{display:block}}
+
+/* charter and finance sections */
+.grid.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.card .big{font-family:var(--serif);font-size:26px;font-weight:700;color:var(--accent);margin:0 0 6px}
+.h3{font-family:var(--serif);font-size:22px;margin:30px 0 12px}
+.more{font-size:15px;margin-top:18px}
+.bar{display:flex;height:22px;border-radius:11px;overflow:hidden;border:1px solid var(--line)}
+.bar .seg{display:block}
+.s0{background:#1f6f54}.s1{background:#d9952a}.s2{background:#b9532b}.s3{background:#6b7f8c}.s4{background:#b8b2a2}
+.legend{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;padding:0;margin:10px 0 18px;font-size:14px}
+.legend li{padding:0}.legend li::before{content:none}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}
+.tablewrap{overflow-x:auto;margin:0 0 18px}
+table.money{border-collapse:collapse;width:100%;font-size:15px;background:var(--surface)}
+table.money th,table.money td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+table.money th:first-child,table.money td:first-child{text-align:left;white-space:normal}
+table.money thead th{font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+table.money tr.total td{font-weight:700;border-top:2px solid var(--accent)}
+
+.lead-figure{font-family:var(--serif);font-size:26px;font-weight:700;color:var(--accent);margin:0 0 6px}

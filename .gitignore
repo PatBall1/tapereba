@@ -5,3 +5,4 @@ literature/sources/
 # Local-only records (Drive links and IDs)
 *.local.md
 .DS_Store
+__pycache__/
