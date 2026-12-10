@@ -2694,6 +2694,7 @@ main > .section {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: right bottom;
 }
 
 .hero2::after {
@@ -2701,8 +2702,8 @@ main > .section {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(15, 28, 21, 0.25) 0%, rgba(15, 28, 21, 0.2) 30%, rgba(15, 28, 21, 0.86) 78%, var(--forest) 100%),
-    linear-gradient(90deg, rgba(15, 28, 21, 0.55) 0%, rgba(15, 28, 21, 0) 70%);
+    linear-gradient(180deg, rgba(15, 28, 21, 0.3) 0%, rgba(15, 28, 21, 0.1) 35%, rgba(15, 28, 21, 0.3) 80%, var(--forest) 100%),
+    linear-gradient(90deg, rgba(15, 28, 21, 0.82) 0%, rgba(15, 28, 21, 0.6) 38%, rgba(15, 28, 21, 0) 72%);
 }
 
 .hero2-inner {
