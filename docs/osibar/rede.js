@@ -38,8 +38,9 @@
 
   function card(p) {
     const c = el('article', 'rede-card');
-    c.appendChild(el('h3', '', p.name));
-    const meta = [pick(p, 'discipline') || pick(p, 'area'), p.institution, pick(p, 'level')].filter(Boolean).join(' · ');
+    if (p.example) c.appendChild(el('span', 'rede-badge', en() ? 'Fictional example' : 'Exemplo fictício'));
+    c.appendChild(el('h3', '', pick(p, 'name')));
+    const meta = [pick(p, 'discipline') || pick(p, 'area'), pick(p, 'institution'), pick(p, 'level')].filter(Boolean).join(' · ');
     if (meta) c.appendChild(el('p', 'rede-card-meta', meta));
     const place = [p.people, pick(p, 'region')].filter(Boolean).join(' · ');
     if (place) c.appendChild(el('p', 'rede-card-place', place));
@@ -48,10 +49,12 @@
     (p.open_to || []).forEach((k) => { if (OPEN[k]) tags.appendChild(el('span', '', OPEN[k][en() ? 1 : 0])); });
     (p.languages || []).forEach((l) => tags.appendChild(el('span', 'is-lang', l)));
     if (tags.children.length) c.appendChild(tags);
-    const b = el('button', 'text-link', en() ? 'Send an invitation →' : 'Enviar um convite →');
-    b.type = 'button';
-    b.addEventListener('click', () => { const d = $('contactDialog'); if (d && d.showModal) d.showModal(); });
-    c.appendChild(b);
+    if (!p.example) {
+      const b = el('button', 'text-link', en() ? 'Send an invitation →' : 'Enviar um convite →');
+      b.type = 'button';
+      b.addEventListener('click', () => { const d = $('contactDialog'); if (d && d.showModal) d.showModal(); });
+      c.appendChild(b);
+    }
     return c;
   }
 
@@ -60,10 +63,11 @@
     results.textContent = '';
     empty.hidden = profiles.length > 0;
     none.hidden = !(profiles.length > 0 && list.length === 0);
-    const n = list.length, t = profiles.length;
+    const n = list.length, t = profiles.length, allEx = t > 0 && profiles.every((p) => p.example);
+    const ex = $('redeExample'); if (ex) ex.hidden = !profiles.some((p) => p.example);
     count.textContent = t === 0 ? '' : en()
-      ? `${n} of ${t} profile${t === 1 ? '' : 's'}`
-      : `${n} de ${t} ${t === 1 ? 'perfil' : 'perfis'}`;
+      ? `${n} of ${t} ${allEx ? 'example ' : ''}profile${t === 1 ? '' : 's'}`
+      : `${n} de ${t} ${t === 1 ? 'perfil' : 'perfis'}${allEx ? ' de exemplo' : ''}`;
     if (view === 'region') {
       const groups = new Map();
       list.forEach((p) => {
