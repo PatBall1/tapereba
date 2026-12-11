@@ -105,7 +105,7 @@
   new MutationObserver(refresh).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 
   const src = new URLSearchParams(location.search).get('dados') || 'assets/rede/perfis.json';
-  fetch(/^[\w./-]+\.json$/.test(src) ? src : 'assets/rede/perfis.json')
+  fetch((/^[\w./-]+\.json$/.test(src) ? src : 'assets/rede/perfis.json') + '?v=3', { cache: 'no-cache' })
     .then((r) => (r.ok ? r.json() : { profiles: [] }))
     .catch(() => ({ profiles: [] }))
     .then((d) => { profiles = (d.profiles || []).filter((p) => p && p.name); refresh(); });
