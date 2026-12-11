@@ -1,151 +1,98 @@
 {
- "note": "Perfis fictícios de exemplo. Nenhum corresponde a uma pessoa real.",
+ "note": "Perfis dos integrantes do Grupo Taperebá, com os dados da seção de equipe do site.",
  "profiles": [
   {
-   "example": true,
-   "name": "Perfil de exemplo 1",
-   "name_en": "Example profile 1",
-   "discipline": "Ecologia aquática",
-   "discipline_en": "Aquatic ecology",
-   "area": "Ciências ambientais",
-   "area_en": "Environmental sciences",
-   "institution": "Universidade (exemplo)",
-   "institution_en": "University (example)",
-   "level": "Doutorado",
-   "level_en": "Doctorate",
-   "region": "Norte",
-   "region_en": "North",
-   "open_to": [
-    "talks",
-    "collab"
-   ],
-   "languages": [
-    "Português"
-   ],
-   "summary": "Qualidade da água e peixes em rios de várzea.",
-   "summary_en": "Water quality and fish in floodplain rivers."
+   "group": true,
+   "name": "Andreza Carvalho Ferreira",
+   "photo": "assets/people/sm/andreza.jpg",
+   "area": "Pesquisa socioambiental",
+   "area_en": "Socio-environmental research",
+   "institution": "INPA · Amazônia",
+   "institution_en": "INPA · Amazonia",
+   "region": "Norte do Brasil",
+   "region_en": "Northern Brazil",
+   "summary": "Pesquisa socioambiental, diálogo comunitário e articulação territorial na Amazônia.",
+   "summary_en": "Socio-environmental research, community dialogue, and territorial validation in Amazonia."
   },
   {
-   "example": true,
-   "name": "Perfil de exemplo 2",
-   "name_en": "Example profile 2",
-   "discipline": "Linguística e tradução jurídica",
-   "discipline_en": "Linguistics and legal translation",
-   "area": "Linguística",
-   "area_en": "Linguistics",
-   "institution": "Universidade (exemplo)",
-   "institution_en": "University (example)",
-   "level": "Pós-doutorado",
-   "level_en": "Postdoctorate",
-   "region": "Centro-Oeste",
-   "region_en": "Centre-West",
-   "open_to": [
-    "talks",
-    "events"
-   ],
-   "languages": [
-    "Português",
-    "English"
-   ],
-   "summary": "Tradução de textos legais para línguas indígenas.",
-   "summary_en": "Translation of legal texts into Indigenous languages."
+   "group": true,
+   "name": "Augusto Motta",
+   "photo": "assets/people/sm/augusto.jpg",
+   "area": "Tecnologias ambientais abertas",
+   "area_en": "Open environmental technologies",
+   "institution": "UFPA",
+   "institution_en": "UFPA",
+   "region": "Norte do Brasil",
+   "region_en": "Northern Brazil",
+   "summary": "Tecnologias ambientais abertas, sistemas IoT e redes colaborativas com territórios.",
+   "summary_en": "Open environmental technologies, IoT systems, and collaborative community networks."
   },
   {
-   "example": true,
-   "name": "Perfil de exemplo 3",
-   "name_en": "Example profile 3",
-   "discipline": "Bioacústica",
-   "discipline_en": "Bioacoustics",
-   "area": "Ciências ambientais",
-   "area_en": "Environmental sciences",
-   "institution": "Universidade (exemplo)",
-   "institution_en": "University (example)",
-   "level": "Doutorado",
-   "level_en": "Doctorate",
-   "region": "Norte",
-   "region_en": "North",
-   "open_to": [
-    "collab"
-   ],
-   "languages": [
-    "Português"
-   ],
-   "summary": "Monitoramento da fauna por gravações sonoras.",
-   "summary_en": "Wildlife monitoring through sound recordings."
+   "group": true,
+   "name": "Cristian Heredia Ligorria",
+   "photo": "assets/people/sm/cristian.jpg",
+   "area": "Direito climático",
+   "area_en": "Climate law",
+   "institution": "UWE Bristol",
+   "institution_en": "UWE Bristol",
+   "region": "Reino Unido",
+   "region_en": "United Kingdom",
+   "summary": "Direito climático, salvaguardas socioambientais e integração com políticas públicas.",
+   "summary_en": "Climate law, socio-environmental safeguards, and public policy integration."
   },
   {
-   "example": true,
-   "name": "Perfil de exemplo 4",
-   "name_en": "Example profile 4",
-   "discipline": "Saúde coletiva",
-   "discipline_en": "Public health",
-   "area": "Saúde",
-   "area_en": "Health",
-   "institution": "Universidade (exemplo)",
-   "institution_en": "University (example)",
-   "level": "Pós-doutorado",
-   "level_en": "Postdoctorate",
-   "region": "Nordeste",
-   "region_en": "Northeast",
-   "open_to": [
-    "talks",
-    "events",
-    "collab"
-   ],
-   "languages": [
-    "Português",
-    "Español"
-   ],
-   "summary": "Mercúrio, alimentação e saúde em comunidades ribeirinhas.",
-   "summary_en": "Mercury, diet and health in riverside communities."
+   "group": true,
+   "name": "Donald Manigat",
+   "photo": "assets/people/sm/donald.jpg",
+   "area": "Comunicação intercultural",
+   "area_en": "Intercultural communication",
+   "institution": "CAPACREAM / UNIFAP",
+   "institution_en": "CAPACREAM / UNIFAP",
+   "region": "Norte do Brasil",
+   "region_en": "Northern Brazil",
+   "summary": "Comunicação intercultural, linguagem acessível e sociobiodiversidade amazônica.",
+   "summary_en": "Intercultural communication, visual language, and socio-biodiversity in Amazonia."
   },
   {
-   "example": true,
-   "name": "Perfil de exemplo 5",
-   "name_en": "Example profile 5",
-   "discipline": "Sensoriamento remoto",
-   "discipline_en": "Remote sensing",
-   "area": "Geociências",
-   "area_en": "Geosciences",
-   "institution": "Universidade (exemplo)",
-   "institution_en": "University (example)",
-   "level": "Doutorado",
-   "level_en": "Doctorate",
-   "region": "Sudeste",
-   "region_en": "Southeast",
-   "open_to": [
-    "events",
-    "collab"
-   ],
-   "languages": [
-    "Português",
-    "English"
-   ],
-   "summary": "Mapas de fogo e desmatamento feitos com as comunidades.",
-   "summary_en": "Fire and deforestation maps made with communities."
+   "group": true,
+   "name": "James Ball",
+   "photo": "assets/people/sm/james.jpg",
+   "area": "Monitoramento ecológico",
+   "area_en": "Ecological monitoring",
+   "institution": "Universidade de Cambridge",
+   "institution_en": "University of Cambridge",
+   "region": "Reino Unido",
+   "region_en": "United Kingdom",
+   "summary": "Monitoramento ecológico, ciência aberta e diálogo entre dados e saberes locais.",
+   "summary_en": "Ecological monitoring, open science, and dialogue between scientific and local knowledge."
   },
   {
-   "example": true,
-   "name": "Perfil de exemplo 6",
-   "name_en": "Example profile 6",
-   "discipline": "Educação escolar indígena",
-   "discipline_en": "Indigenous school education",
-   "area": "Educação",
-   "area_en": "Education",
-   "institution": "Universidade (exemplo)",
-   "institution_en": "University (example)",
-   "level": "Doutorado",
-   "level_en": "Doctorate",
-   "region": "Sul",
-   "region_en": "South",
-   "open_to": [
-    "talks"
-   ],
-   "languages": [
-    "Português"
-   ],
-   "summary": "Formação de professores e materiais didáticos bilíngues.",
-   "summary_en": "Teacher training and bilingual teaching materials."
+   "group": true,
+   "name": "Laís Ferreira Maia",
+   "photo": "assets/people/sm/lais.jpg",
+   "area": "Metodologias participativas",
+   "area_en": "Participatory methodologies",
+   "institution": "Universidade de Bristol",
+   "institution_en": "University of Bristol",
+   "region": "Reino Unido",
+   "region_en": "United Kingdom",
+   "summary": "Metodologias participativas, redes colaborativas e co-desenvolvimento ético.",
+   "summary_en": "Participatory methodologies, collaborative networks, and ethical co-development."
+  },
+  {
+   "group": true,
+   "name": "Yuri Kuikuru",
+   "photo": "assets/people/sm/yuri.jpg",
+   "people": "Povo Kuikuro",
+   "people_en": "Kuikuro People",
+   "area": "Saberes indígenas",
+   "area_en": "Indigenous knowledge",
+   "institution": "UFRGS",
+   "institution_en": "UFRGS",
+   "region": "Sul do Brasil",
+   "region_en": "Southern Brazil",
+   "summary": "Saberes indígenas, cosmovisão, autonomia territorial e articulação entre aldeias.",
+   "summary_en": "Indigenous knowledge, cosmovision, territorial autonomy, and inter-community articulation."
   }
  ]
 }

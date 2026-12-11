@@ -3881,3 +3881,6 @@ main > .section {
 .know-quote { margin: 30px 0 0; padding: 4px 0 4px 22px; border-left: 3px solid var(--ochre); }
 .know-quote p { font-family: var(--font-serif); font-style: italic; font-size: clamp(18px, 1.7vw, 22px); line-height: 1.5; color: var(--forest-light); margin: 0 0 10px; }
 .know-quote footer { font-size: 14px; color: var(--ink-muted); }
+.rede-photo { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+.rede-badge.is-group { border-style: solid; border-color: transparent; background: var(--bg-sage-tint); color: var(--forest-light); }
+.rede-card:has(.rede-badge.is-group) { border-style: solid; background: #fff; }

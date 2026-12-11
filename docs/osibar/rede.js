@@ -31,18 +31,20 @@
     if (open.value && !(p.open_to || []).includes(open.value)) return false;
     const terms = norm(q.value).split(/\s+/).filter(Boolean);
     if (!terms.length) return true;
-    const hay = norm([p.name, p.people, p.area, p.area_en, p.discipline, p.discipline_en, p.institution, p.region, p.region_en,
+    const hay = norm([p.name, p.people, p.people_en, p.institution_en, p.area, p.area_en, p.discipline, p.discipline_en, p.institution, p.region, p.region_en,
       p.level, p.level_en, p.summary, p.summary_en, (p.languages || []).join(' ')].join(' '));
     return terms.every((t) => hay.includes(t));
   }
 
   function card(p) {
     const c = el('article', 'rede-card');
+    if (p.photo) { const im = el('img', 'rede-photo'); im.src = p.photo; im.alt = ''; im.loading = 'lazy'; im.width = 64; im.height = 64; c.appendChild(im); }
+    if (p.group) c.appendChild(el('span', 'rede-badge is-group', 'Grupo Taperebá'));
     if (p.example) c.appendChild(el('span', 'rede-badge', en() ? 'Fictional example' : 'Exemplo fictício'));
     c.appendChild(el('h3', '', pick(p, 'name')));
     const meta = [pick(p, 'discipline') || pick(p, 'area'), pick(p, 'institution'), pick(p, 'level')].filter(Boolean).join(' · ');
     if (meta) c.appendChild(el('p', 'rede-card-meta', meta));
-    const place = [p.people, pick(p, 'region')].filter(Boolean).join(' · ');
+    const place = [pick(p, 'people'), pick(p, 'region')].filter(Boolean).join(' · ');
     if (place) c.appendChild(el('p', 'rede-card-place', place));
     if (pick(p, 'summary')) c.appendChild(el('p', 'rede-card-sum', pick(p, 'summary')));
     const tags = el('p', 'rede-tags');
@@ -64,7 +66,7 @@
     empty.hidden = profiles.length > 0;
     none.hidden = !(profiles.length > 0 && list.length === 0);
     const n = list.length, t = profiles.length, allEx = t > 0 && profiles.every((p) => p.example);
-    const ex = $('redeExample'); if (ex) ex.hidden = !profiles.some((p) => p.example);
+    const ex = $('redeExample'); if (ex) ex.hidden = !profiles.some((p) => p.group);
     count.textContent = t === 0 ? '' : en()
       ? `${n} of ${t} ${allEx ? 'example ' : ''}profile${t === 1 ? '' : 's'}`
       : `${n} de ${t} ${t === 1 ? 'perfil' : 'perfis'}${allEx ? ' de exemplo' : ''}`;
@@ -105,7 +107,7 @@
   new MutationObserver(refresh).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 
   const src = new URLSearchParams(location.search).get('dados') || 'assets/rede/perfis.json';
-  fetch((/^[\w./-]+\.json$/.test(src) ? src : 'assets/rede/perfis.json') + '?v=3', { cache: 'no-cache' })
+  fetch((/^[\w./-]+\.json$/.test(src) ? src : 'assets/rede/perfis.json') + '?v=4', { cache: 'no-cache' })
     .then((r) => (r.ok ? r.json() : { profiles: [] }))
     .catch(() => ({ profiles: [] }))
     .then((d) => { profiles = (d.profiles || []).filter((p) => p && p.name); refresh(); });
