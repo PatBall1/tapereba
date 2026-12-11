@@ -3800,3 +3800,77 @@ main > .section {
     display: none;
   }
 }
+
+/* =====================================================================
+   REDE DE PESQUISADORES INDÍGENAS (proposta)
+   ===================================================================== */
+.rede-band { background: var(--forest); color: var(--bg-cream); }
+.rede-band-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(28px, 5vw, 72px); align-items: end; }
+.rede-band-grid > * { min-width: 0; }
+.rede-band .display { color: var(--bg-cream); margin-bottom: 0; }
+.rede-band .display em { color: var(--ochre); }
+.rede-band p { color: rgba(244, 240, 229, 0.82); font-size: 17px; line-height: 1.65; margin: 0 0 22px; }
+
+.rede-title { max-width: 16ch; }
+.rede-lead { font-size: 18px; line-height: 1.65; color: var(--ink-muted); max-width: 62ch; margin: 0 0 14px; }
+.rede-note { font-size: 15px; color: var(--ink); max-width: 62ch; margin: 0 0 30px; padding-left: 14px; border-left: 3px solid var(--ochre); }
+
+.rede-tool { background: var(--bg-paper); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: clamp(18px, 3vw, 32px); box-shadow: var(--shadow-soft); }
+.rede-filters { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 14px; align-items: end; }
+.rede-field { display: grid; gap: 6px; min-width: 0; }
+.rede-field span { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); }
+.rede-field input, .rede-field select { width: 100%; min-width: 0; font: inherit; font-size: 15px; color: var(--ink); background: #fff; border: 1px solid rgba(23, 39, 30, 0.22); border-radius: var(--radius-sm); padding: 12px 14px; min-height: 48px; }
+.rede-field input:focus-visible, .rede-field select:focus-visible { outline: 2px solid var(--ochre-deep); outline-offset: 2px; }
+.rede-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.rede-view { display: inline-flex; border: 1px solid rgba(23, 39, 30, 0.22); border-radius: var(--radius-pill); padding: 3px; background: #fff; }
+.rede-view button { font: inherit; font-size: 14px; font-weight: 600; border: 0; background: none; color: var(--ink-muted); padding: 8px 16px; border-radius: var(--radius-pill); cursor: pointer; }
+.rede-view button.is-active { background: var(--forest); color: var(--bg-cream); }
+.rede-actions .text-link, .rede-card .text-link { background: none; border: 0; padding: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.rede-count { font-size: 14px; color: var(--ink-muted); margin: 18px 0 0; min-height: 1px; }
+.rede-results { margin-top: 14px; }
+.rede-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.rede-group + .rede-group { margin-top: 28px; }
+.rede-group-title { font-family: var(--font-serif); font-size: 21px; margin: 0 0 12px; }
+.rede-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-md); padding: 20px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.rede-card h3 { font-family: var(--font-serif); font-size: 21px; line-height: 1.2; margin: 0; overflow-wrap: anywhere; }
+.rede-card p { margin: 0; font-size: 14.5px; line-height: 1.5; }
+.rede-card-meta { color: var(--ink); font-weight: 600; }
+.rede-card-place, .rede-card-sum { color: var(--ink-muted); }
+.rede-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px !important; }
+.rede-tags span { font-size: 12.5px; font-weight: 600; padding: 4px 10px; border-radius: var(--radius-pill); background: var(--bg-sage-tint); color: var(--forest-light); }
+.rede-tags span.is-lang { background: var(--ochre-pale); color: #6d4a12; }
+.rede-card .text-link { margin-top: auto; padding-top: 8px; text-align: left; }
+.rede-empty { text-align: center; padding: clamp(28px, 5vw, 56px) 16px; border: 1.5px dashed rgba(23, 39, 30, 0.24); border-radius: var(--radius-md); margin-top: 6px; }
+.rede-empty strong { display: block; font-family: var(--font-serif); font-size: clamp(24px, 3vw, 32px); font-weight: 500; margin-bottom: 10px; }
+.rede-empty p { max-width: 54ch; margin: 0 auto 20px; color: var(--ink-muted); font-size: 16px; line-height: 1.6; }
+
+.rede-how { background: var(--bg-sand); }
+.rede-two { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(28px, 5vw, 72px); align-items: start; }
+.rede-two > * { min-width: 0; }
+.rede-template { margin: 0; background: var(--bg-paper); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 6px 24px; }
+.rede-template > div { display: grid; grid-template-columns: 11em 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.rede-template > div:last-child { border-bottom: 0; }
+.rede-template dt { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ochre-deep); padding-top: 3px; }
+.rede-template dd { margin: 0; font-size: 15.5px; color: var(--ink); }
+.rede-rules { margin-top: 28px; }
+.rede-questions { margin: 0; }
+
+@media (max-width: 900px) {
+  .rede-band-grid, .rede-two { grid-template-columns: 1fr; }
+  .rede-filters { grid-template-columns: 1fr 1fr; }
+  .rede-field-wide { grid-column: 1 / -1; }
+  .rede-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .rede-filters, .rede-grid { grid-template-columns: 1fr; }
+  .rede-template > div { grid-template-columns: 1fr; gap: 2px; }
+}
+
+/* Ensaio */
+.essay h1 { font-size: clamp(28px, 4vw, 42px); text-transform: none; }
+.essay .only-pt h1 { text-transform: lowercase; }
+.essay .only-pt h1::first-letter { text-transform: uppercase; }
+.essay-byline { font-size: 14px !important; color: var(--ink-muted) !important; padding-bottom: 18px; border-bottom: 1px solid var(--line); margin-bottom: 26px !important; }
+.essay p { font-size: 17px; line-height: 1.75; }
+.essay h1 + .essay-byline + p { font-family: var(--font-serif); font-size: clamp(20px, 2.4vw, 25px); line-height: 1.45; color: var(--forest-light); }
+.rede-title, .rede-two .display, .rede-rules-section .display { margin-bottom: 18px; }

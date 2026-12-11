@@ -575,12 +575,14 @@ if os.path.isdir(COLETIVO):
     for name, title, main in (("carta.html", "Carta de fundação (rascunho)", carta_main()), ("modelo.html", "Orçamento do piloto e cenários", modelo_main())):
         top, bot = shell(index_html, title, name)
         open(os.path.join(COLETIVO, name), "w", encoding="utf-8").write(top + main + "  " + bot)
-    mp = os.path.join(COLETIVO, "materiais.html")
-    if os.path.exists(mp):
-        m = open(mp, encoding="utf-8").read()
-        body = m[m.index("<main>") + len("<main>"):m.index("</main>")]
-        top, bot = shell(index_html, "Materiais de exemplo", "materiais.html")
-        open(mp, "w", encoding="utf-8").write(top + body + bot)
+    # Pages whose <main> is written by hand in the front-end repo: only the shell (head, nav, footer) is renewed.
+    for name, title in (("materiais.html", "Materiais de exemplo"), ("rede.html", "Rede de pesquisadores indígenas (proposta)"), ("ensaio.html", "Inovação, tecnologia e ancestralidade")):
+        mp = os.path.join(COLETIVO, name)
+        if os.path.exists(mp):
+            m = open(mp, encoding="utf-8").read()
+            body = m[m.index("<main>") + len("<main>"):m.index("</main>")]
+            top, bot = shell(index_html, title, name)
+            open(mp, "w", encoding="utf-8").write(top + body + bot)
     os.makedirs(os.path.join(COLETIVO, "assets", "docs"), exist_ok=True)
     shutil.copyfile(os.path.join(HERE, "financial-model.xlsx"), os.path.join(COLETIVO, "assets", "docs", "osibar-financial-model.xlsx"))
 print("snippets written; pilot", round(P_TOTAL), "base total", round(tot[3]))

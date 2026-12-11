@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17271e">
+  <meta name="description"
+    content="Osibar: uma proposta do Grupo Taperebá para co-desenvolver tecnologia com as comunidades tradicionais da Amazônia. Comunidade, saberes tradicionais e tecnologia, nessa ordem de escuta.">
+  <title>Osibar · Rede de pesquisadores indígenas (proposta)</title>
+  <link rel="icon" type="image/png" href="assets/logo-96.png">
+
+  <link rel="preload" href="assets/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=27">
+</head>
+
+<body id="topo">
+  <!-- Friso geométrico inspirado em cestaria/grafismo tradicional -->
+  <div class="woven-border" aria-hidden="true"></div>
+
+  <!-- BARRA SUPERIOR UNIFORME EM LINHA ÚNICA + SELETOR PT/EN -->
+  <div class="navbar-wrap">
+    <header class="navbar">
+      <a class="logo-lockup" href="index.html" aria-label="Osibar">
+        <span class="logo-emblem">
+          <img src="assets/logo-96.png" alt="Raízes: símbolo do Osibar">
+        </span>
+        <span class="logo-title">
+          <strong>Osi<span>bar</span></strong>
+          <small>Amazônica Ongisu</small>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a href="index.html#ideia" data-en="Mission">Missão</a>
+        <a href="index.html#principios" data-en="Principles">Princípios</a>
+        <a href="index.html#escuta" data-en="How it works">Como funciona</a>
+        <a href="index.html#governanca" data-en="Who decides">Quem decide</a>
+        <a href="index.html#origem" data-en="Who we are">Quem somos</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="carta.html" data-en="Charter">Carta</a>
+        <a href="modelo.html" data-en="Budget">Orçamento</a>
+        <a href="materiais.html" data-en="Materials">Materiais</a>
+        <a href="rede.html" class="is-active" data-en="Network">Rede</a>
+      </nav>
+
+      <div class="nav-cta-group">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn is-active" data-set-lang="pt">PT</button>
+          <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+        </div>
+        <a class="btn btn-ochre nav-support" href="index.html#apoie" data-en="Support">Apoie</a>
+        <button class="mobile-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav"
+          aria-label="Menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </header>
+
+    <nav class="mobile-drawer" id="mobileNav" hidden aria-label="Menu móvel">
+      <a href="index.html#nome" data-en="The name">O nome</a>
+      <a href="index.html#ideia" data-en="Our mission">Nossa missão</a>
+      <a href="index.html#saberes" data-en="Traditional knowledge">Saberes tradicionais</a>
+      <a href="index.html#principios" data-en="Our 15 principles">Os 15 princípios</a>
+      <a href="index.html#escuta" data-en="How it works">Como funciona</a>
+      <a href="index.html#governanca" data-en="Who decides">Quem decide</a>
+      <a href="index.html#apoie" data-en="Take part and support">Faça parte e apoie</a>
+      <a href="index.html#origem" data-en="Where we come from, who we are">De onde viemos, quem somos</a>
+      <a href="carta.html" data-en="Founding charter">Carta de fundação</a>
+      <a href="modelo.html" data-en="Budget">Orçamento</a>
+      <a href="materiais.html" data-en="Example materials">Materiais de exemplo</a>
+      <a href="rede.html" data-en="Network of Indigenous researchers">Rede de pesquisadores indígenas</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="section page-intro rede-page">
+      <div class="container">
+        <p class="doc-actions">
+          <a class="btn btn-ghost-dark" href="index.html#rede" data-en="← Back">← Voltar</a>
+        </p>
+        <span class="eyebrow" data-en="Proposal · under construction">Proposta · em construção</span>
+        <h1 class="display rede-title" data-en-html="A network of <em>Indigenous researchers</em>">Rede de <em>pesquisadoras e pesquisadores indígenas</em></h1>
+        <p class="rede-lead" data-en="A place to find Indigenous scientists at doctoral and postdoctoral level by area of work, discipline and region, so that they are easier to invite to talks, events and collaborations. The idea came up in the group during the workshop presentations on 11 December 2026.">
+          Um lugar para encontrar cientistas indígenas em nível de doutorado e pós-doutorado por área de atuação,
+          disciplina e região, para que seja mais fácil convidá-los para palestras, eventos e colaborações. A ideia
+          surgiu no grupo durante as apresentações do workshop, em 11 de dezembro de 2026.</p>
+        <p class="rede-note" data-en="The search below already works, but the network has no profiles yet. Nobody is listed here without having asked to be.">
+          A busca abaixo já funciona, mas a rede ainda não tem perfis. Ninguém aparece aqui sem ter pedido para aparecer.</p>
+
+        <div class="rede-tool" id="redeTool">
+          <form class="rede-filters" id="redeFilters" role="search" onsubmit="return false">
+            <label class="rede-field rede-field-wide">
+              <span data-en="Search">Buscar</span>
+              <input type="search" id="redeQ" autocomplete="off" placeholder="Nome, tema, instituição…" data-en-placeholder="Name, topic, institution…">
+            </label>
+            <label class="rede-field">
+              <span data-en="Field of knowledge">Área do conhecimento</span>
+              <select id="redeArea"><option value="" data-en="All">Todas</option></select>
+            </label>
+            <label class="rede-field">
+              <span data-en="Region">Região</span>
+              <select id="redeRegion"><option value="" data-en="All">Todas</option></select>
+            </label>
+            <label class="rede-field">
+              <span data-en="Available for">Disponível para</span>
+              <select id="redeOpen">
+                <option value="" data-en="Anything">Qualquer convite</option>
+                <option value="talks" data-en="Talks">Palestras</option>
+                <option value="events" data-en="Events">Eventos</option>
+                <option value="collab" data-en="Collaborations">Colaborações</option>
+              </select>
+            </label>
+            <div class="rede-actions">
+              <div class="rede-view" role="group" aria-label="Modo de exibição">
+                <button type="button" class="is-active" data-view="list" data-en="List">Lista</button>
+                <button type="button" data-view="region" data-en="By region">Por região</button>
+              </div>
+              <button type="button" class="text-link" id="redeReset" data-en="Clear filters">Limpar filtros</button>
+            </div>
+          </form>
+          <p class="rede-count" id="redeCount" aria-live="polite"></p>
+          <div class="rede-results" id="redeResults"></div>
+          <div class="rede-empty" id="redeEmpty" hidden>
+            <strong data-en="No profiles yet">Ainda não há perfis</strong>
+            <p data-en="The network opens with the first people who choose to be part of it. If you are an Indigenous researcher and would like to be listed, or to help shape how this works, write to us.">
+              A rede abre com as primeiras pessoas que escolherem fazer parte dela. Se você é pesquisadora ou
+              pesquisador indígena e quer aparecer aqui, ou ajudar a definir como isso funciona, escreva para nós.</p>
+            <a class="btn btn-forest js-contact" href="index.html#apoie" data-subject="Rede de pesquisadores indígenas" data-en="I want to take part">Quero fazer parte</a>
+          </div>
+          <div class="rede-empty" id="redeNone" hidden>
+            <strong data-en="No profile matches these filters">Nenhum perfil corresponde a esses filtros</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rede-how">
+      <div class="container rede-two">
+        <div>
+          <span class="eyebrow" data-en="A profile">Um perfil</span>
+          <h2 class="display" data-en-html="What each person <em>chooses to show</em>">O que cada pessoa <em>escolhe mostrar</em></h2>
+          <p class="rede-lead" data-en="This is the template, not a person. Every field is optional except the name, and the person can change or remove their profile at any time.">
+            Este é o modelo, não uma pessoa. Todo campo é opcional, menos o nome, e a pessoa pode alterar ou
+            retirar o perfil quando quiser.</p>
+        </div>
+        <dl class="rede-template" aria-label="Modelo de perfil">
+          <div><dt data-en="Name">Nome</dt><dd data-en="As the person wishes to be named">Como a pessoa quer ser chamada</dd></div>
+          <div><dt data-en="People">Povo</dt><dd data-en="Only if the person wants to state it">Só se a pessoa quiser informar</dd></div>
+          <div><dt data-en="Field and discipline">Área e disciplina</dt><dd data-en="In their own words">Nas palavras dela</dd></div>
+          <div><dt data-en="Institution and level">Instituição e nível</dt><dd data-en="Doctorate, postdoctorate">Doutorado, pós-doutorado</dd></div>
+          <div><dt data-en="Region">Região</dt><dd data-en="The one the person chooses, never a home community by default">A que a pessoa escolher, nunca a comunidade de origem por padrão</dd></div>
+          <div><dt data-en="Available for">Disponível para</dt><dd data-en="Talks, events, collaborations">Palestras, eventos, colaborações</dd></div>
+          <div><dt data-en="Languages">Línguas</dt><dd data-en="The ones they work in">Aquelas em que trabalha</dd></div>
+          <div><dt data-en="Contact">Contato</dt><dd data-en="Through a message form. No e-mail address or phone number is published">Por um formulário de mensagem. Nenhum e-mail ou telefone é publicado</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section rede-rules-section">
+      <div class="container">
+        <span class="eyebrow" data-en="Rules we propose">Regras que propomos</span>
+        <h2 class="display" data-en-html="Visibility <em>with consent</em>">Visibilidade <em>com consentimento</em></h2>
+        <ol class="ed-list ed-list-3 rede-rules">
+          <li><span class="ed-num">01</span><div><h3 data-en="Each person registers themselves">Cada pessoa se inscreve</h3><p data-en="No profile is copied from other sites, CVs or publications. A profile exists only because its owner created it.">Nenhum perfil é copiado de outros sites, currículos ou publicações. Um perfil só existe porque a pessoa o criou.</p></div></li>
+          <li><span class="ed-num">02</span><div><h3 data-en="Each person controls their profile">Cada pessoa controla o seu perfil</h3><p data-en="They decide what appears, and can edit or remove it at any time, with no need to explain.">Ela decide o que aparece e pode editar ou retirar quando quiser, sem precisar explicar.</p></div></li>
+          <li><span class="ed-num">03</span><div><h3 data-en="Contact goes through a form">O contato passa por um formulário</h3><p data-en="Invitations reach the person without their address being published. They answer whom they wish.">O convite chega à pessoa sem que o endereço dela seja publicado. Ela responde a quem quiser.</p></div></li>
+          <li><span class="ed-num">04</span><div><h3 data-en="Place is shown only in broad terms">O lugar aparece só em termos amplos</h3><p data-en="Region or institution, as the person chooses. A map, if there is one, follows the same rule.">Região ou instituição, à escolha da pessoa. Um mapa, se houver, segue a mesma regra.</p></div></li>
+          <li><span class="ed-num">05</span><div><h3 data-en="No ranking, no metrics">Sem ranking, sem métricas</h3><p data-en="The network exists to make people easier to find and invite, not to compare them.">A rede serve para facilitar encontrar e convidar pessoas, não para compará-las.</p></div></li>
+          <li><span class="ed-num">06</span><div><h3 data-en="An invitation is not free labour">Convite não é trabalho gratuito</h3><p data-en="Whoever invites someone to a talk or a collaboration should say what is offered in return: fee, travel, authorship.">Quem convida para uma palestra ou colaboração deve dizer o que oferece em troca: remuneração, viagem, autoria.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section rede-open-section">
+      <div class="container rede-two">
+        <div>
+          <span class="eyebrow" data-en="Still open">Ainda em aberto</span>
+          <h2 class="display" data-en-html="Questions <em>for the group</em>">Perguntas <em>para o grupo</em></h2>
+          <p class="rede-lead" data-en="This page is a first sketch. These are the decisions that come before the network opens.">
+            Esta página é um primeiro esboço. Estas são as decisões que vêm antes de a rede abrir.</p>
+        </div>
+        <ul class="know-list rede-questions">
+          <li data-en="Who is listed? The idea began with doctoral and postdoctoral researchers. Should the network also be open to knowledge holders put forward by their own communities, with or without a degree?">Quem aparece? A ideia começou com pesquisadores em nível de doutorado e pós-doutorado. A rede deveria também estar aberta a detentores de saberes indicados pelas próprias comunidades, com ou sem título?</li>
+          <li data-en="Who looks after it? Someone has to receive registrations, answer questions and remove what should not be there.">Quem cuida? Alguém precisa receber as inscrições, responder dúvidas e retirar o que não deveria estar lá.</li>
+          <li data-en="How do we confirm who someone is without turning that into a barrier or an inspection?">Como confirmar quem a pessoa é sem transformar isso em barreira ou em fiscalização?</li>
+          <li data-en="Should there be a map? If so, at what level of detail, and who decides?">Deve haver um mapa? Se sim, com que nível de detalhe, e quem decide?</li>
+          <li data-en="Where are the data kept, and under whose rules?">Onde ficam os dados, e sob as regras de quem?</li>
+        </ul>
+      </div>
+    </section>
+    <script src="rede.js?v=1" defer></script>
+  </main>
+
+  <!-- ================= RODAPÉ COM CARTÕES DE CONTATO ================= -->
+  <footer class="site-footer" id="contato">
+    <div class="container">
+      <div class="footer-contact-cards footer-contact-one">
+        <div class="f-card">
+          <small data-en="Talk to us">Fale com a gente</small>
+          <strong data-en="A community, a funder, a host, or someone with a skill to offer">Comunidade, financiador,
+            anfitriã ou alguém com um ofício a oferecer</strong>
+          <span data-en="We answer in Portuguese or English. If you think we got something wrong, we want to hear that too.">Respondemos
+            em português ou inglês. Se você acha que erramos em alguma coisa, também queremos ouvir.</span>
+          <a class="btn btn-ochre js-contact" href="index.html#apoie" data-subject="Osibar" data-en="Write to us">Escreva para nós</a>
+        </div>
+      </div>
+
+      <p class="prototype-note"
+        data-en="This site's look, name and images can be changed by the first community that invites us.">
+        O visual, o nome e as imagens deste site podem ser mudados pela primeira comunidade que nos convidar.</p>
+      <div class="footer-bottom">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <img src="assets/logo-96.png" alt="Osibar"
+            style="width:36px; height:36px; border-radius:8px; object-fit:contain; background:rgba(244,240,229,0.95); padding:2px;">
+          <div>
+            <strong style="color:var(--bg-cream);" data-en="Osibar · Grupo Taperebá">Osibar · Grupo Taperebá</strong> · <span data-en="Community, traditional knowledge and technology, listening in that order.">Comunidade,
+              saberes tradicionais e tecnologia, nessa ordem de escuta.</span>
+          </div>
+        </div>
+        <div style="display:flex; gap:18px; flex-wrap:wrap;">
+          <a href="index.html#ideia" data-en="Mission">Missão</a>
+          <a href="index.html#principios" data-en="Principles">Princípios</a>
+          <a href="index.html#governanca" data-en="Who decides">Quem decide</a>
+          <a href="index.html#apoie" data-en="Support">Apoie</a>
+          <a href="carta.html" data-en="Charter">Carta</a>
+          <a href="modelo.html" data-en="Budget">Orçamento</a>
+          <a href="materiais.html" data-en="Materials">Materiais</a>
+          <a href="rede.html" data-en="Network">Rede</a>
+          <a href="#topo" data-en="Back to top ↑">Voltar ao topo ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX PARA IMAGENS DO DTPRO AIR MINI -->
+  <dialog class="contact-dialog" id="contactDialog" aria-labelledby="contactDialogTitle">
+    <h2 id="contactDialogTitle" data-en="Our contact channel opens soon">Nosso canal de contato abre em breve</h2>
+    <p data-en="We are setting up one address for communities, funders, hosts and volunteers. Please come back in a few days.">
+      Estamos preparando um endereço único para comunidades, financiadores, anfitriãs e voluntários. Volte em
+      alguns dias.</p>
+    <button class="btn btn-forest" type="button" id="closeContactDialog" data-en="Close">Fechar</button>
+  </dialog>
+
+  <dialog class="lightbox" id="mediaDialog" aria-label="Imagem ampliada">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:14px;">
+      <strong style="font-size:14px;" data-en="Visual Guide · DTPro Air Mini">Guia Visual · DTPro Air Mini</strong>
+      <button class="btn btn-ghost-dark" type="button" id="closeMediaDialog" style="padding:6px 14px;"
+        data-en="Close ×">Fechar ×</button>
+    </div>
+    <div
+      style="background:var(--bg-cream); border-radius:var(--radius-md); padding:18px; display:grid; place-items:center;">
+      <img id="mediaDialogImg" src="" alt="" style="max-height:64vh; width:auto; object-fit:contain;">
+    </div>
+    <p id="mediaDialogCaption" style="margin-top:12px; font-size:13.5px; color:var(--ink-muted);"></p>
+  </dialog>
+
+  <script src="app.js?v=20"></script>
+</body>
+
+</html>
